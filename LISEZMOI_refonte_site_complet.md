@@ -57,7 +57,9 @@ Les textes entre crochets `[À COMPLÉTER …]` sont visibles sur le site tant q
 
 ## Bascule du domaine
 
-Au 21/12/2026, le DNS est géré par Cloudflare. Le domaine principal passe par le proxy Cloudflare (nuage orange), il n'existe pas d'enregistrement www et les emails passent par Cloudflare Email Routing (enregistrements MX).
+**Faite le 21/12/2026.** `refonte` fusionnée dans `main` ; chez Cloudflare, les 4 A de GitHub Pages sont remplacés par un CNAME `@` et un CNAME `www` vers `a13093e029dd4f87.vercel-dns-017.com` (DNS only) ; `www` renvoie en 308 vers le domaine principal ; protection Vercel passée en « Standard Protection » pour ouvrir le site public. MX et TXT inchangés. Le relevé de l'ancienne zone est dans la page Notion du plan de redirection. Les étapes ci-dessous restent pour mémoire.
+
+Avant la bascule, le DNS était géré par Cloudflare. Le domaine principal passait par le proxy Cloudflare (nuage orange) vers GitHub Pages, le CNAME `www` pointait vers `aymericdussauze.github.io` et les emails passent par Cloudflare Email Routing (enregistrements MX).
 
 1. **Avant de toucher au DNS**, exporter la zone Cloudflare : DNS → Records → Export. C'est la sauvegarde pour revenir en arrière.
 2. **Fusionner `refonte` dans `main`** : Vercel met la production à jour. GitHub Pages republie aussi le nouveau site, sans conséquence.
@@ -74,7 +76,7 @@ Au 21/12/2026, le DNS est géré par Cloudflare. Le domaine principal passe par 
    - `www` qui doit renvoyer vers le domaine principal ;
    - les redirections `/blog`, `/analyse-devis`, `/simulateur` ;
    - un envoi d'email vers contact@adora-economie.fr.
-8. **Retour arrière** : réimporter l'export Cloudflare. GitHub Pages reste actif une semaine pour cela.
+8. **Retour arrière** : sur décision du 21/12, GitHub Pages et les anciennes pages sont supprimés le jour même. Pour revenir en arrière, il faudrait recréer les 4 A GitHub Pages (185.199.108.153 à 185.199.111.153), réactiver Pages et restaurer les fichiers depuis l'historique Git (commit e96021a).
 
 ## Après la bascule
 
@@ -87,7 +89,7 @@ Au 21/12/2026, le DNS est géré par Cloudflare. Le domaine principal passe par 
   - PDFShift ;
   - GitHub Pages, au bout d'une semaine sans incident (Settings → Pages), puis les fichiers `CNAME` et `_config.yml`.
 - [ ] **Formspree reste en service** pour la lettre, le benchmark et l'estimateur. Chaque demande de benchmark arrive par email : réponds avec le lien du rapport sous 24 heures ouvrées.
-- [ ] **Fichiers à supprimer du dépôt**, déjà redirigés, donc jamais servis :
+- [x] **Fichiers supprimés du dépôt le 21/12/2026** (avec `audit-avant-achat-immobilier.html`, `CNAME` et `_config.yml`), déjà redirigés, donc jamais servis :
   - `professionnels.html`, `analyse-devis.html`, `sur-mesure.html` ;
   - `simulateur.html`, `maprimerenov-2026-bareme.html`, `estimateur.html`, `audit-formulaire.html` ;
   - `paiement-reussi.html`, `paiement-reussi-devis.html`, `paiement-reussi-benchmark.html` ;
