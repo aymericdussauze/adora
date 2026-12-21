@@ -110,3 +110,24 @@
 .apart-banner-inner{max-width:1120px;margin:0 auto;padding:12px 28px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:space-between}
 .apart-banner a{color:#5B21B6;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 @media (max-width:600px){.apart-banner-inner{padding:12px 18px}}
+
+
+/* Motif du métré, styles partagés (pages refondues et articles) */
+.rf-pic{display:block;width:100%;height:auto;color:#0E7490;--art-ac:#8B5CF6;overflow:visible}
+.rf-pic .ln{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:square}
+.rf-pic .lt{fill:none;stroke:currentColor;stroke-width:1.2;opacity:.7}
+.rf-pic .ac{fill:none;stroke:var(--art-ac);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.rf-pic .ac.thin{stroke-width:1;stroke-dasharray:2.5 2.5}
+.rf-pic .acf{fill:var(--art-ac);fill-opacity:.14}
+.rf-pic .dash{stroke-dasharray:3 3}
+.rf-pic text{font-family:var(--mono,'JetBrains Mono',monospace);font-size:9.5px;fill:currentColor}
+.rf-pic .tx-ac{fill:var(--art-ac);font-size:11px}
+
+/* Articles et pages outils : mêmes libellés que les pages refondues */
+body .article-tag{text-transform:none;letter-spacing:0;font-size:12.5px}
+body .section-label,body .bm-eyebrow,body .content-label{display:inline-flex;align-items:flex-start;gap:10px;text-transform:none;letter-spacing:0;font-size:14.5px}
+body .section-label::before,body .bm-eyebrow::before,body .content-label::before{content:'';flex:none;width:30px;height:12px;margin-top:.32em;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 12' fill='none' stroke='%230E7490' stroke-width='1.4'%3E%3Cpath d='M1 6H29M1 1V11M29 1V11'/%3E%3Cpath d='M0 8.5L2.5 3.5M27.5 8.5L30 3.5'/%3E%3C/svg%3E")}
+.article-hero .container{position:relative}
+.ar-art{position:absolute;right:24px;top:50%;transform:translateY(-50%);width:270px;padding:28px 26px;border:1px solid rgba(255,255,255,.12);border-radius:16px;background:rgba(255,255,255,.03)}
+.ar-art .rf-pic{color:#CBD5E1;--art-ac:#22D3EE}
+@media (max-width:1180px){.ar-art{display:none}}
