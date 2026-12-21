@@ -147,9 +147,8 @@
             </div>
 
             <p class="adora-cmp-text">
-              Ce site utilise des cookies pour mesurer son audience et améliorer votre expérience.
-              Les cookies de mesure sont déposés uniquement avec votre accord.
-              <a href="/politique-confidentialite.html" class="adora-cmp-link">En savoir plus</a>.
+              Ce site mesure son audience avec des cookies, déposés seulement si vous les acceptez.
+              <a href="/politique-confidentialite" class="adora-cmp-link">En savoir plus</a>.
             </p>
 
             <div class="adora-cmp-actions">

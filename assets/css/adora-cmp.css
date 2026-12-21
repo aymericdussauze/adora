@@ -324,6 +324,49 @@
   .adora-cmp-btn {
     width: 100%;
   }
+
+  /* Bandeau initial compact (21/12/2026) : il ne doit pas cacher le premier écran.
+     Accepter et Refuser côte à côte, de même taille ; Personnaliser en dessous. */
+  .adora-cmp-card {
+    padding: 14px 14px 8px;
+  }
+
+  .adora-cmp-view[data-view="banner"] .adora-cmp-header {
+    margin-bottom: 4px;
+  }
+
+  .adora-cmp-view[data-view="banner"] .adora-cmp-icon {
+    display: none;
+  }
+
+  .adora-cmp-view[data-view="banner"] .adora-cmp-title {
+    font-size: 15px;
+  }
+
+  .adora-cmp-view[data-view="banner"] .adora-cmp-text {
+    font-size: 13px;
+    line-height: 1.45;
+    margin-bottom: 10px;
+  }
+
+  .adora-cmp-view[data-view="banner"] .adora-cmp-actions {
+    flex-direction: row;
+    gap: 8px 8px;
+  }
+
+  .adora-cmp-view[data-view="banner"] .adora-cmp-btn {
+    flex: 1 1 0;
+    width: auto;
+    padding: 10px 8px;
+    min-height: 44px;
+  }
+
+  .adora-cmp-view[data-view="banner"] .adora-cmp-btn-ghost {
+    flex: 1 1 100%;
+    min-height: 36px;
+    padding: 6px 8px;
+    font-size: 13px;
+  }
 }
 
 /* ─── Bouton "Gérer mes cookies" footer ────────────────────────────── */
