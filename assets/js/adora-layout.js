@@ -107,3 +107,32 @@
     if (d && d.event === 'Tally.FormSubmitted') { ev('generate_lead', { form: 'envoyer_votre_dossier' }); }
   });
 })();
+
+// ADORA BARRE MOBILE (21/12/2026) : « Appeler » et « Réserver 15 min » toujours à portée de pouce.
+// Visible sur téléphone seulement (adora-layout.css, max-width 760px). Clics comptés via data-ev.
+(function () {
+  'use strict';
+  var TEL = '+33672010767';
+  var CAL = 'https://cal.com/aymeric-adora/decouverte?utm_source=adora-economie.fr&utm_medium=site&utm_content=barre-mobile';
+  var ICON_TEL = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>';
+  var ICON_CAL = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>';
+
+  function init() {
+    if (!document.body || document.querySelector('.amob')) { return; }
+    var bar = document.createElement('div');
+    bar.className = 'amob';
+    bar.setAttribute('role', 'region');
+    bar.setAttribute('aria-label', 'Contact rapide');
+    bar.innerHTML =
+      '<a class="amob-btn is-call" href="tel:' + TEL + '" data-ev="mobile_barre_appel">' + ICON_TEL + 'Appeler</a>' +
+      '<a class="amob-btn is-cal" href="' + CAL + '" target="_blank" rel="noopener" data-ev="mobile_barre_rdv">' + ICON_CAL + 'Réserver 15 min</a>';
+    document.body.appendChild(bar);
+    document.body.classList.add('has-amob');
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();

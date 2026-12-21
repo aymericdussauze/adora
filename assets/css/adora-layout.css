@@ -141,3 +141,23 @@ body .section-label::before,body .bm-eyebrow::before,body .content-label::before
 body .article-meta{color:rgba(226,232,240,.85)}
 body .article-cta .btn-accent{color:#0D1025}
 body .bm-reassure a{text-decoration:underline;text-underline-offset:2px}
+
+/* Barre mobile « Appeler / Réserver 15 min » (21/12/2026)
+   Ajoutée par adora-layout.js sur toutes les pages. Téléphone seulement.
+   Elle remplace le bouton flottant « Appeler » des anciennes pages outils. */
+.amob{display:none}
+@media (max-width:760px){
+ .amob{position:fixed;left:0;right:0;bottom:0;z-index:90;display:flex;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(13,16,37,.97);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-top:1px solid rgba(255,255,255,.1);font-family:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif}
+ .amob-btn{flex:1 1 0;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 10px;border-radius:10px;font-size:15.5px;font-weight:700;line-height:1.2;text-decoration:none;white-space:nowrap}
+ .amob-btn svg{flex:none;width:18px;height:18px}
+ .amob-btn.is-call{background:#22D3EE;border:1px solid #22D3EE;color:#0D1025}
+ .amob-btn.is-cal{background:transparent;border:1px solid rgba(255,255,255,.35);color:#fff}
+ .amob-btn:focus-visible{outline:3px solid #22D3EE;outline-offset:2px}
+ body.has-amob{padding-bottom:calc(67px + env(safe-area-inset-bottom))}
+ body.has-amob .adora-cmp-overlay{bottom:calc(79px + env(safe-area-inset-bottom))}
+ body.has-amob .mobile-call-btn{display:none!important}
+ body.has-amob .bm-float{bottom:calc(91px + env(safe-area-inset-bottom))}
+ /* « Réserver 15 min » est déjà dans la barre : l'en-tête garde « Envoyer votre dossier » */
+ body.has-amob .rf-hero .rf-ctas a[href*="cal.com"]{display:none}
+}
+@media print{.amob{display:none!important}}
