@@ -21,12 +21,12 @@
 <link rel="preload" href="/assets/fonts/Montserrat-800-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/PlusJakartaSans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts/adora-fonts.css">
-<link rel="stylesheet" href="/assets/css/adora-layout.css?v=20261221b">
-<link rel="stylesheet" href="/assets/css/adora-refonte.css?v=20261221b">
-<script src="/assets/js/adora-layout.js?v=20261221b" defer></script>
-<script src="/assets/js/adora-forms.js?v=20261221b" defer></script>
-<link rel="stylesheet" href="/assets/css/adora-cmp.css?v=20261221b">
-<script src="/assets/js/adora-cmp.js?v=20261221b"></script>
+<link rel="stylesheet" href="/assets/css/adora-layout.css?v=20261221c">
+<link rel="stylesheet" href="/assets/css/adora-refonte.css?v=20261221c">
+<script src="/assets/js/adora-layout.js?v=20261221c" defer></script>
+<script src="/assets/js/adora-forms.js?v=20261221c" defer></script>
+<link rel="stylesheet" href="/assets/css/adora-cmp.css?v=20261221c">
+<script src="/assets/js/adora-cmp.js?v=20261221c"></script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -90,6 +90,14 @@
     },
     {
      "@type": "Question",
+     "name": "Que se passe-t-il si la note arrive en retard ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Si je dépasse la date de remise écrite au devis, la note n'est pas facturée et l'acompte vous est remboursé. La date se décale seulement si une pièce manque ou si la demande s'élargit en cours de route, et je vous l'écris le jour même."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "Pouvez-vous venir sur place ?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -146,16 +154,16 @@
     <div>
     <nav class="abc" aria-label="Fil d'Ariane"><ol><li><a href="/">Accueil</a></li><li aria-current="page">Contre-chiffrer</li></ol></nav>
     <p class="rf-eyebrow">Offre 3 · Contre-chiffrer</p>
-    <h1>Un chiffrage est contesté ? <em>Un contre-chiffrage indépendant, sur pièces.</em></h1>
-    <p class="rf-lead">Pour les parties en litige, particuliers ou sociétés, et leurs avocats. Je relis les chiffrages en présence, je refais le chiffrage poste par poste et je vous remets une note signée, que vous pouvez verser au dossier.</p>
+    <h1>Un chiffrage est contesté ? <em>Une note signée, remise avant votre date butoir.</em></h1>
+    <p class="rf-lead">Pour les parties en litige, particuliers ou sociétés, et leurs avocats. Je relis les chiffrages en présence et je refais le chiffrage poste par poste : chaque quantité est mesurée sur les plans, chaque prix renvoie à sa source. La date de remise est fixée au devis, et si la note arrive en retard, elle n'est pas facturée.</p>
     <div class="rf-ctas">
       <a class="rf-btn rf-btn-main" href="/contact" data-ev="contre_hero_dossier">Envoyer votre dossier</a>
-      <a class="rf-btn rf-btn-line" href="https://cal.com/aymeric-adora/decouverte" target="_blank" rel="noopener" data-ev="contre_hero_appel">Réserver 15 min</a>
+      <a class="rf-btn rf-btn-line" href="https://cal.com/aymeric-adora/decouverte?utm_source=adora-economie.fr&amp;utm_medium=site&amp;utm_content=contre-chiffrage-travaux-litige" target="_blank" rel="noopener" data-ev="contre_hero_appel">Réserver 15 min</a>
     </div>
     <ul class="rf-chips">
       <li>Revue critique <strong>630 €</strong></li>
       <li>Revue et contre-chiffrage <strong>1 050 €</strong></li>
-      <li>Note sous 5 à 10 jours ouvrés</li>
+      <li>Note non facturée <strong>si elle arrive en retard</strong></li>
     </ul>
       </div>
     <div class="rf-hero-art" aria-hidden="true"><svg class="rf-pic" width="160" height="96" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 160 96" role="img" aria-label="Deux montants et leur écart"><path class="lt" d="M18 86 H142"/><rect class="ln" x="36" y="18" width="30" height="68"/><rect class="ac acf" x="88" y="42" width="30" height="44"/><path class="lt dash" d="M66 18 H124"/><path class="ac" d="M124 18 H130 V42 H124"/><text fill="currentColor" stroke="none" font-size="9.5" font-family="monospace" class="tx-ac" x="146" y="34" text-anchor="middle">Δ</text></svg></div>
@@ -201,6 +209,42 @@
   </div>
 </section>
 
+<section class="rf-sec" id="garantie" aria-labelledby="garantie-titre">
+  <div class="rf-container rf-split">
+    <div>
+      <span class="rf-kicker">Garantie de délai</span>
+      <h2 class="rf-h2" id="garantie-titre">Une date de remise écrite au devis. En retard, la note n'est pas facturée.</h2>
+      <p class="rf-for" style="margin-top:12px">Une procédure a ses dates : la note doit arriver avant, pas après. La date de remise figure sur le devis. Si je la dépasse, vous ne payez pas la note et l'acompte vous est remboursé.</p>
+    </div>
+    <ul class="rf-checks">
+      <li>La date court à partir de la réception des pièces complètes et de l'acompte</li>
+      <li>Une pièce manquante, ou une demande élargie en cours de route, décale la date d'autant : je vous l'écris le jour même</li>
+      <li>La garantie vaut pour les deux forfaits, les dossiers au temps passé et l'option délai court</li>
+    </ul>
+  </div>
+</section>
+
+<section class="rf-sec is-paper" id="extrait" aria-labelledby="extrait-titre">
+  <div class="rf-container">
+    <div class="rf-head">
+      <span class="rf-kicker">À quoi ressemble la note</span>
+      <h2 id="extrait-titre">Chaque montant se retrouve ligne par ligne</h2>
+      <p>Pour chaque poste : le chiffrage contesté, la quantité mesurée sur les plans, le prix unitaire et sa source, puis l'écart. Les postes oubliés par le chiffrage contesté sont ajoutés, même quand ils augmentent le total.</p>
+    </div>
+    <div class="rf-table-wrap">
+      <table class="rf-table">
+        <thead><tr><th scope="col">Poste</th><th scope="col">Chiffrage contesté</th><th scope="col">Quantité retenue</th><th scope="col">Prix unitaire et source</th><th scope="col">Montant retenu</th><th scope="col">Écart</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Doublage plaque de plâtre</strong><br>pièces de vie</td><td class="is-num" data-label="Chiffrage contesté">92&nbsp;m² × 68&nbsp;€<br>6&nbsp;256&nbsp;€</td><td class="is-num" data-label="Quantité retenue">74,5&nbsp;m²<br><small>métré, plan A-03</small></td><td class="is-num" data-label="Prix unitaire et source">61&nbsp;€/m²<br><small>base de prix pro, index BT01</small></td><td class="is-num" data-label="Montant retenu">4&nbsp;544,50&nbsp;€</td><td class="is-num" data-label="Écart">−1&nbsp;711,50&nbsp;€</td></tr>
+          <tr><td><strong>Carrelage grès cérame</strong><br>séjour et cuisine</td><td class="is-num" data-label="Chiffrage contesté">forfait<br>4&nbsp;800&nbsp;€</td><td class="is-num" data-label="Quantité retenue">38,2&nbsp;m²<br><small>métré, plan A-02</small></td><td class="is-num" data-label="Prix unitaire et source">96&nbsp;€/m²<br><small>base de prix pro, index BT01</small></td><td class="is-num" data-label="Montant retenu">3&nbsp;667,20&nbsp;€</td><td class="is-num" data-label="Écart">−1&nbsp;132,80&nbsp;€</td></tr>
+          <tr><td><strong>Reprise peinture plafonds</strong><br>oubliée</td><td class="is-num" data-label="Chiffrage contesté">non chiffrée</td><td class="is-num" data-label="Quantité retenue">41,0&nbsp;m²<br><small>métré, plan A-03</small></td><td class="is-num" data-label="Prix unitaire et source">24&nbsp;€/m²<br><small>base de prix pro, index BT01</small></td><td class="is-num" data-label="Montant retenu">984,00&nbsp;€</td><td class="is-num" data-label="Écart">+984,00&nbsp;€</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="rf-table-note">Exemple de présentation, chiffres d'illustration. Une vraie note reprend tous les postes, cite les pièces utilisées et donne pour chaque montant une fourchette et ses hypothèses.</p>
+  </div>
+</section>
+
 <section class="rf-sec" aria-labelledby="livrable-titre">
   <div class="rf-container rf-split">
     <div class="rf-prose">
@@ -208,6 +252,7 @@
       <h2 class="rf-h2" id="livrable-titre">Une note qu'un juge, un expert ou la partie adverse peut suivre</h2>
       <p>La note explique chaque poste : la quantité retenue et comment elle a été mesurée, le prix unitaire et sa source, l'écart avec le chiffrage contesté. Le tableur de chiffrage l'accompagne, formules visibles.</p>
       <p>Elle est signée, datée, et indique les pièces sur lesquelles elle repose.</p>
+      <p><strong>Un échange de restitution est compris</strong> : par téléphone ou en visio, je vous explique la note, à vous et à votre avocat si vous le souhaitez, et nous repérons les points que l'autre partie contestera.</p>
     </div>
     <div class="rf-note is-iris">
       <h3>Ce que l'avis n'est pas</h3>
@@ -245,7 +290,7 @@
     <ul class="rf-kv">
       <li><b>MÉTHODE</b>Traçable : chaque quantité et chaque prix renvoie à sa source</li>
       <li><b>FORMAT</b>Une note signée et un tableur, versables au dossier</li>
-      <li><b>DÉLAI</b>Fixé au devis, avec une option délai court</li>
+      <li><b>DÉLAI</b>Date de remise au devis, note non facturée si elle arrive en retard</li>
       <li><b>PIÈCES</b>Confidentielles, utilisées pour la seule mission</li>
     </ul>
   </div>
@@ -271,6 +316,7 @@
     <div class="rf-head"><h2 id="faq-titre">Questions fréquentes</h2></div>
     <div class="rf-faq">
       <details><summary>Est-ce une expertise judiciaire ?</summary><p>Non. C'est un avis technique produit à votre initiative. Il peut être versé au dossier et discuté, mais il ne remplace pas l'expertise ordonnée par le juge.</p></details>
+      <details><summary>Que se passe-t-il si la note arrive en retard ?</summary><p>Si je dépasse la date de remise écrite au devis, la note n'est pas facturée et l'acompte vous est remboursé. La date se décale seulement si une pièce manque ou si la demande s'élargit en cours de route, et je vous l'écris le jour même.</p></details>
       <details><summary>Pouvez-vous venir sur place ?</summary><p>Le travail se fait sur pièces. Une visite, en Normandie ou en Île-de-France, est possible sur devis séparé.</p></details>
       <details><summary>Je n'ai pas encore d'avocat. Pouvez-vous m'aider ?</summary><p>Oui, pour le chiffrage. Pour la stratégie et les questions de droit, il vous faudra un avocat ; la note lui servira.</p></details>
       <details><summary>Comment se passe le paiement ?</summary><p>Devis forfaitaire, puis acompte de 30 % par virement ou par lien de paiement. Le solde est dû à la remise de la note.</p></details>
@@ -283,11 +329,11 @@
     <div class="rf-cta">
       <div>
         <h2>Un chiffrage à contester ?</h2>
-        <p>Envoyez les pièces et la date butoir : devis sous 2 jours ouvrés.</p>
+        <p>Envoyez les pièces et la date butoir : devis sous 2 jours ouvrés, avec la date de remise garantie.</p>
       </div>
       <div class="rf-cta-btns">
         <a class="rf-btn rf-btn-ink" href="/contact" data-ev="contre_final_dossier">Envoyer votre dossier</a>
-        <a class="rf-btn rf-btn-outline" href="https://cal.com/aymeric-adora/decouverte" target="_blank" rel="noopener" data-ev="contre_final_appel">Réserver 15 min</a>
+        <a class="rf-btn rf-btn-outline" href="https://cal.com/aymeric-adora/decouverte?utm_source=adora-economie.fr&amp;utm_medium=site&amp;utm_content=contre-chiffrage-travaux-litige" target="_blank" rel="noopener" data-ev="contre_final_appel">Réserver 15 min</a>
       </div>
     </div>
   </div>
@@ -326,7 +372,7 @@
     <p class="afoot-title">Contact</p>
     <a href="tel:+33672010767">06 72 01 07 67</a>
     <a href="mailto:contact@adora-economie.fr">contact@adora-economie.fr</a>
-    <a href="https://cal.com/aymeric-adora/decouverte" target="_blank" rel="noopener">Réserver 15 min</a>
+    <a href="https://cal.com/aymeric-adora/decouverte?utm_source=adora-economie.fr&amp;utm_medium=site&amp;utm_content=contre-chiffrage-travaux-litige" target="_blank" rel="noopener">Réserver 15 min</a>
   </div>
 </div>
 <div class="afoot-legal">© 2026 ADORA · EI Aymeric Dussauze · SIRET 532 886 918 00020 · TVA non applicable, art. 293 B du CGI<br><a href="/mentions-legales">Mentions légales</a> · <a href="/politique-confidentialite">Confidentialité</a> · <a href="/cgv">CGV</a> · <button type="button" class="adora-cmp-footer-link" onclick="if(window.adoraConsent)window.adoraConsent.show()">Gérer mes cookies</button> · <a href="/particuliers">Vous êtes particulier ?</a></div>

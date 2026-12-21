@@ -188,6 +188,7 @@ p{margin:0}
  .rf-table tr:last-child{border-bottom:none}
  .rf-table td{padding:4px 0;border:none}
  .rf-table .is-num{margin-top:6px;font-size:15px;font-weight:600}
+ .rf-table td[data-label]::before{content:attr(data-label);display:block;font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--teal);margin-bottom:2px}
 }
 @media (prefers-reduced-motion:reduce){.rf *{transition:none!important}html{scroll-behavior:auto}}
 .rf-card.rf-kv li,.rf-card .rf-kv li{color:var(--text)}

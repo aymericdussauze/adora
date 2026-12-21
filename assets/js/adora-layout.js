@@ -87,3 +87,23 @@
     init();
   }
 })();
+
+// ADORA MESURE : clics sur les boutons (data-ev) et envoi du formulaire Tally, comptés dans
+// Google Analytics seulement si le visiteur l'a accepté (gtag est bloqué sinon).
+(function () {
+  function ev(name, params) {
+    try { if (typeof window.gtag === 'function') { window.gtag('event', name, params); } } catch (e) {}
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[data-ev]') : null;
+    if (a) { ev('cta_click', { cta: a.getAttribute('data-ev'), page: location.pathname }); }
+  }, true);
+  window.addEventListener('message', function (e) {
+    var host = '';
+    try { host = new URL(e.origin).hostname; } catch (x) { return; }
+    if (!/(^|\.)tally\.so$/.test(host)) { return; }
+    var d = e.data;
+    if (typeof d === 'string') { try { d = JSON.parse(d); } catch (x) { return; } }
+    if (d && d.event === 'Tally.FormSubmitted') { ev('generate_lead', { form: 'envoyer_votre_dossier' }); }
+  });
+})();
