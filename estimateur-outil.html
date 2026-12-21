@@ -7,8 +7,17 @@
     <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-<title>Estimateur de travaux — ADORA</title>
-<meta name="description" content="Estimez gratuitement le coût de vos travaux de rénovation en 2 minutes. 15 postes, coefficients régionaux, rapport PDF professionnel.">
+<title>Estimateur de travaux gratuit | ADORA</title>
+<meta name="robots" content="noindex, follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Estimateur de travaux gratuit | ADORA">
+<meta property="og:image" content="https://adora-economie.fr/og-default.jpg">
+<meta property="og:description" content="Estimez gratuitement le coût de vos travaux de rénovation en 2 minutes : 15 postes et coefficients régionaux.">
+<meta property="og:url" content="https://adora-economie.fr/estimateur-outil">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="ADORA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Estimez gratuitement le coût de vos travaux de rénovation en 2 minutes : 15 postes et coefficients régionaux.">
 <link rel="canonical" href="https://adora-economie.fr/estimateur-outil">
     <link rel="preconnect" href="https://browser.sentry-cdn.com" crossorigin>
 <link rel="stylesheet" href="assets/fonts/adora-fonts.css">
@@ -327,12 +336,6 @@ input,select{font-family:inherit}
   "browserRequirements": "Requires JavaScript",
   "inLanguage": "fr-FR",
   "isAccessibleForFree": true,
-  "offers": {
-    "@type": "Offer",
-    "name": "Rapport PDF complet",
-    "price": "49",
-    "priceCurrency": "EUR"
-  },
   "creator": {
     "@type": "ProfessionalService",
     "@id": "https://adora-economie.fr/#business",
@@ -1536,7 +1539,7 @@ window.addEventListener("scroll", () => {
         const banner = document.createElement("div");
         banner.id = "resumeBanner";
         banner.style.cssText = "position:fixed;bottom:0;left:0;right:0;z-index:200;background:var(--navy,#0D1025);color:#fff;padding:16px 24px;display:flex;align-items:center;justify-content:center;gap:16px;box-shadow:0 -4px 20px rgba(0,0,0,.15);font-size:14px;font-family:'Plus Jakarta Sans',sans-serif";
-        banner.innerHTML = '<span>Vous avez une estimation en cours (étape ' + (parseInt(savedStep) + 1) + '/8)</span>' +
+        banner.innerHTML = '<span>Vous avez une estimation en cours (étape ' + (parseInt(savedStep) + 1) + ' sur 8)</span>' +
           '<button onclick="restoreSession()" style="background:var(--accent,#22D3EE);color:var(--navy,#0D1025);border:none;padding:8px 20px;border-radius:8px;font-weight:700;font-size:13px;cursor:pointer;font-family:inherit">Reprendre</button>' +
           '<button onclick="clearSession()" style="background:transparent;color:rgba(237,233,254,.6);border:1px solid rgba(255,255,255,.15);padding:8px 16px;border-radius:8px;font-size:13px;cursor:pointer;font-family:inherit">Recommencer</button>';
         document.body.appendChild(banner);

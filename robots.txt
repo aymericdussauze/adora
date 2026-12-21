@@ -1,62 +1,29 @@
-# ═══════════════════════════════════════════════════════════════════════════
-# robots.txt — adora-economie.fr
-# ═══════════════════════════════════════════════════════════════════════════
-# Posture : HYBRIDE (décision actée 28/04/2026)
-#   • Crawlers de RECHERCHE / RÉPONSE LIVE IA → autorisés (visibilité)
-#   • Crawlers d'ENTRAÎNEMENT IA → bloqués (protection contenu)
-#
-# Source : audit SEO 28/04/2026, section "AI Search Readiness"
-# Référence : https://llmstxt.org/ + https://platform.openai.com/docs/bots
-# ═══════════════════════════════════════════════════════════════════════════
+# robots.txt, adora-economie.fr
+# Posture décidée le 21/12/2026 : site public ouvert à tous les robots, moteurs de recherche
+# et assistants IA compris, recherche comme entraînement, pour que ces outils connaissent ADORA.
+# Aucun contenu confidentiel n'est publié sur le site.
 
-# ─── Crawlers SEO classiques ─────────────────────────────────────────────
 User-agent: *
 Allow: /
 Disallow: /email-templates/
-Disallow: /.well-known/
 Disallow: /_scripts/
 
-# ─── IA — RÉPONSES LIVE (autorisés) ──────────────────────────────────────
-# OpenAI ChatGPT (mode search, ne sert pas à l'entraînement)
+# Assistants IA, recherche et lecture à la demande d'un utilisateur
 User-agent: OAI-SearchBot
-Allow: /
-
-# Perplexity.ai (recherche live)
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
 User-agent: PerplexityBot
+User-agent: Perplexity-User
 Allow: /
 
-# Anthropic Claude (recherche live + accès web in-chat)
-User-agent: ClaudeBot
-Allow: /
-
-# Google AI Overviews + Gemini (dual-use, nécessaire pour AI Overviews SERP)
-User-agent: Google-Extended
-Allow: /
-
-# ─── IA — ENTRAÎNEMENT (bloqués) ─────────────────────────────────────────
-# OpenAI GPT training crawler
+# Entraînement des modèles (Google-Extended : applis Gemini, sans effet sur Google Search
+# ni sur les AI Overviews, qui dépendent de Googlebot)
 User-agent: GPTBot
-Disallow: /
-
-# Common Crawl (data utilisée par de nombreux LLM open-source)
-User-agent: CCBot
-Disallow: /
-
-# ByteDance / TikTok / Doubao
-User-agent: Bytespider
-Disallow: /
-
-# Apple Intelligence training (Applebot continue à être autorisé pour Spotlight/Siri)
+User-agent: ClaudeBot
+User-agent: Google-Extended
 User-agent: Applebot-Extended
-Disallow: /
+User-agent: CCBot
+Allow: /
 
-# Meta AI training
-User-agent: meta-externalagent
-Disallow: /
-
-# Amazon Alexa / Rufus training
-User-agent: Amazonbot
-Disallow: /
-
-# ─── Sitemap ─────────────────────────────────────────────────────────────
 Sitemap: https://adora-economie.fr/sitemap.xml

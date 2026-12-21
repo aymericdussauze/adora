@@ -131,3 +131,13 @@ body .section-label::before,body .bm-eyebrow::before,body .content-label::before
 .ar-art{position:absolute;right:24px;top:50%;transform:translateY(-50%);width:270px;padding:28px 26px;border:1px solid rgba(255,255,255,.12);border-radius:16px;background:rgba(255,255,255,.03)}
 .ar-art .rf-pic{color:#CBD5E1;--art-ac:#22D3EE}
 @media (max-width:1180px){.ar-art{display:none}}
+
+/* Optimisation du 21/12/2026 : bloc « Pour aller plus loin » et contrastes */
+.ar-next{margin:44px 0 8px;padding:24px 26px;border:1px solid #E5E7F2;border-left:3px solid #0E7490;border-radius:12px;background:#FAFAFC}
+.ar-next-t{margin:0 0 10px !important;font-family:'Montserrat',sans-serif;font-weight:800;font-size:17px !important;color:#0D1025}
+.ar-next ul{margin:0 !important;padding-left:18px !important}
+.ar-next li{margin:0 0 6px !important;font-size:15.5px !important}
+.ar-next a{color:#0E7490;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+body .article-meta{color:rgba(226,232,240,.85)}
+body .article-cta .btn-accent{color:#0D1025}
+body .bm-reassure a{text-decoration:underline;text-underline-offset:2px}

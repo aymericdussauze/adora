@@ -3,34 +3,156 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/professionnels", "destination": "/chiffrage-dce-economiste", "statusCode": 301 },
-    { "source": "/professionnels.html", "destination": "/chiffrage-dce-economiste", "statusCode": 301 },
-    { "source": "/analyse-devis", "destination": "/relecture-dpgf-estimation", "statusCode": 301 },
-    { "source": "/analyse-devis.html", "destination": "/relecture-dpgf-estimation", "statusCode": 301 },
-    { "source": "/sur-mesure", "destination": "/", "statusCode": 301 },
-    { "source": "/sur-mesure.html", "destination": "/", "statusCode": 301 },
-    { "source": "/blog", "destination": "/ressources", "statusCode": 301 },
-    { "source": "/blog.html", "destination": "/ressources", "statusCode": 301 },
-    { "source": "/index", "destination": "/", "statusCode": 301 },
-    { "source": "/index.html", "destination": "/", "statusCode": 301 },
-    { "source": "/simulateur", "destination": "/particuliers", "statusCode": 301 },
-    { "source": "/simulateur.html", "destination": "/particuliers", "statusCode": 301 },
-    { "source": "/maprimerenov-2026-bareme", "destination": "/particuliers", "statusCode": 301 },
-    { "source": "/maprimerenov-2026-bareme.html", "destination": "/particuliers", "statusCode": 301 },
-    { "source": "/estimateur", "destination": "/estimateur-outil", "statusCode": 301 },
-    { "source": "/estimateur.html", "destination": "/estimateur-outil", "statusCode": 301 },
-    { "source": "/audit-formulaire", "destination": "/contact", "statusCode": 301 },
-    { "source": "/audit-formulaire.html", "destination": "/contact", "statusCode": 301 },
-    { "source": "/paiement-reussi", "destination": "/", "statusCode": 301 },
-    { "source": "/paiement-reussi.html", "destination": "/", "statusCode": 301 },
-    { "source": "/paiement-reussi-devis", "destination": "/contact", "statusCode": 301 },
-    { "source": "/paiement-reussi-devis.html", "destination": "/contact", "statusCode": 301 },
-    { "source": "/paiement-reussi-benchmark", "destination": "/benchmark-honoraires", "statusCode": 301 },
-    { "source": "/paiement-reussi-benchmark.html", "destination": "/benchmark-honoraires", "statusCode": 301 },
-    { "source": "/mon-rapport", "destination": "/estimateur-outil", "statusCode": 301 },
-    { "source": "/mon-rapport.html", "destination": "/estimateur-outil", "statusCode": 301 },
-    { "source": "/partenaires", "destination": "/a-propos#partenaires", "statusCode": 301 },
-    { "source": "/partenaires.html", "destination": "/a-propos#partenaires", "statusCode": 301 }
+    {
+      "source": "/professionnels",
+      "destination": "/chiffrage-dce-economiste",
+      "statusCode": 301
+    },
+    {
+      "source": "/professionnels.html",
+      "destination": "/chiffrage-dce-economiste",
+      "statusCode": 301
+    },
+    {
+      "source": "/analyse-devis",
+      "destination": "/relecture-dpgf-estimation",
+      "statusCode": 301
+    },
+    {
+      "source": "/analyse-devis.html",
+      "destination": "/relecture-dpgf-estimation",
+      "statusCode": 301
+    },
+    {
+      "source": "/sur-mesure",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/sur-mesure.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog",
+      "destination": "/ressources",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog.html",
+      "destination": "/ressources",
+      "statusCode": 301
+    },
+    {
+      "source": "/index",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/simulateur",
+      "destination": "/particuliers",
+      "statusCode": 301
+    },
+    {
+      "source": "/simulateur.html",
+      "destination": "/particuliers",
+      "statusCode": 301
+    },
+    {
+      "source": "/maprimerenov-2026-bareme",
+      "destination": "/particuliers",
+      "statusCode": 301
+    },
+    {
+      "source": "/maprimerenov-2026-bareme.html",
+      "destination": "/particuliers",
+      "statusCode": 301
+    },
+    {
+      "source": "/estimateur",
+      "destination": "/estimateur-outil",
+      "statusCode": 301
+    },
+    {
+      "source": "/estimateur.html",
+      "destination": "/estimateur-outil",
+      "statusCode": 301
+    },
+    {
+      "source": "/audit-formulaire",
+      "destination": "/contact",
+      "statusCode": 301
+    },
+    {
+      "source": "/audit-formulaire.html",
+      "destination": "/contact",
+      "statusCode": 301
+    },
+    {
+      "source": "/paiement-reussi",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/paiement-reussi.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/paiement-reussi-devis",
+      "destination": "/contact",
+      "statusCode": 301
+    },
+    {
+      "source": "/paiement-reussi-devis.html",
+      "destination": "/contact",
+      "statusCode": 301
+    },
+    {
+      "source": "/paiement-reussi-benchmark",
+      "destination": "/benchmark-honoraires",
+      "statusCode": 301
+    },
+    {
+      "source": "/paiement-reussi-benchmark.html",
+      "destination": "/benchmark-honoraires",
+      "statusCode": 301
+    },
+    {
+      "source": "/mon-rapport",
+      "destination": "/estimateur-outil",
+      "statusCode": 301
+    },
+    {
+      "source": "/mon-rapport.html",
+      "destination": "/estimateur-outil",
+      "statusCode": 301
+    },
+    {
+      "source": "/partenaires",
+      "destination": "/a-propos#partenaires",
+      "statusCode": 301
+    },
+    {
+      "source": "/partenaires.html",
+      "destination": "/a-propos#partenaires",
+      "statusCode": 301
+    },
+    {
+      "source": "/audit-avant-achat-immobilier",
+      "destination": "/audit-avant-achat",
+      "statusCode": 301
+    },
+    {
+      "source": "/audit-avant-achat-immobilier.html",
+      "destination": "/audit-avant-achat",
+      "statusCode": 301
+    }
   ],
   "headers": [
     {

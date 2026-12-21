@@ -32,14 +32,12 @@
 
 ## Ressources pour les particuliers
 
-- [Estimateur de travaux](https://adora-economie.fr/estimateur-outil): Ordre de grandeur gratuit en 15 lots, avec le coefficient du département.
-- [Audit avant achat](https://adora-economie.fr/audit-avant-achat): Analyse sur documents d'un bien ancien avant son acquisition, 499 €.
+- [Audit avant achat](https://adora-economie.fr/audit-avant-achat): Analyse sur documents d'un bien ancien avant son acquisition, 499 €, avec trois biens audités.
 - [Prix de la rénovation au m² en 2026](https://adora-economie.fr/prix-renovation-m2-2026)
 - [7 pièges des devis d'artisans](https://adora-economie.fr/pieges-devis-artisans)
 - [Choisir sa gamme de rénovation](https://adora-economie.fr/choisir-sa-gamme-renovation)
 - [Les 15 lots tous corps d'état expliqués](https://adora-economie.fr/15-lots-tce-expliques-particulier)
 - [Diagnostic parasitaire : négocier le prix d'achat](https://adora-economie.fr/diagnostic-parasitaire-negociation)
-- [Audit avant achat immobilier : ce qu'analyse un économiste](https://adora-economie.fr/audit-avant-achat-immobilier)
 
 ## Méta
 
