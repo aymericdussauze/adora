@@ -27,27 +27,20 @@ Cette archive remplace celle de la semaine 1 : elle contient tout le site refond
 - **Sitemap** : 28 adresses, toutes sans .html.
 - **Fichiers techniques** : page 404 aux couleurs du site, nouvelle image de partage par défaut (`og-default.jpg`, avec la nouvelle promesse), `llms.txt` réécrit pour les nouvelles offres.
 
-## Déposer avec GitHub Desktop
+## Dépôt GitHub
 
-1. Branche `refonte` : la créer à partir de main si ce n'est pas déjà fait.
-2. Repository → Show in Finder, puis copier le contenu de l'archive à la racine en remplaçant les fichiers. Le dossier `assets` se fusionne.
-3. Supprimer à la racine :
-   - `blog.html` (remplacée par `ressources.html`) ;
-   - `LISEZMOI_refonte_semaine1.md`, si tu l'avais déposé.
-4. Commit to refonte, puis Publish branch (ou Push).
+Fait le 21/12 : la branche `refonte` est poussée sur `aymericdussauze/adora`. Pour récupérer les fichiers sur ton ordinateur, dans GitHub Desktop : Fetch origin, puis Current branch → refonte. Après la bascule, supprimer `blog.html` n'est plus nécessaire : il a déjà été renommé en `ressources.html` dans la branche.
 
-## Relier à Vercel (une seule fois)
+## Vercel
 
-Dans l'équipe Pro : Add New → Project → importer `aymericdussauze/adora`. Framework : Other, pas de commande de build, sortie à la racine. N'ajoute pas encore le domaine : chaque push sur `refonte` donne une adresse d'aperçu.
+Fait le 21/12 : projet `adora` dans l'équipe Chemin d'Hôtes (formule Pro en essai), relié au dépôt. Production = branche main (encore l'ancien site), aperçu de la refonte : https://adora-git-refonte-chemins-dhotes.vercel.app (connexion Vercel requise).
 
 ## À compléter avant la mise en ligne
 
 Les textes entre crochets `[À COMPLÉTER …]` sont visibles sur le site tant qu'ils ne sont pas remplis.
 
 - [ ] **Adresse postale** : CGV (article 1) et mentions légales.
-- [ ] **Assurance RC Pro** : assureur, numéro de contrat et couverture géographique, à trois endroits : FAQ de l'accueil, page À propos (« Statut et assurance ») et CGV (article 1).
-- [ ] **Médiateur de la consommation** (CGV, article 10) : son nom et ses coordonnées sont obligatoires dès qu'un particulier peut te commander une mission.
-- [ ] **Formulaire Tally** : le créer (champs ci-dessous) et m'envoyer son identifiant pour que je régénère la page Contact. En attendant, cette page propose l'envoi par email.
+- [x] **Formulaire Tally** : créé et publié le 21/12 (identifiant `gbARKN`), intégré à la page Contact. Pièces jointes limitées à 10 Mo par fichier sur la formule gratuite de Tally.
 - [ ] **Accords clients** pour les 4 références (badges « Accord client à obtenir ») : AOLED, Izadi, J.-C. Cohen, Art Bati & Concept. Sans accord, retirer la carte.
 - [ ] **Cas Vérifier (Izadi)** : la fiche Notion indique encore la relecture « En cours ». Ne publie ce cas qu'une fois la relecture livrée.
 - [ ] **Phrases à valider**, car ce sont des engagements :
