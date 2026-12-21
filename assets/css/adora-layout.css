@@ -95,3 +95,12 @@
 .afoot-legal .adora-cmp-footer-link{background:none;border:none;padding:0;color:rgba(237,233,254,.75);font:inherit;cursor:pointer;text-decoration:underline}
 @media (max-width:900px){.afoot-inner{grid-template-columns:1fr 1fr;gap:28px 20px}.afoot-brand{grid-column:1/-1}}
 @media (max-width:480px){.afoot-inner{grid-template-columns:1fr}}
+
+/* ─── Refonte (décembre 2026) : menu à liens directs ───────────────── */
+.anav[data-section="chiffrer"] .anav-item[data-key="chiffrer"]>.anav-trigger,
+.anav[data-section="verifier"] .anav-item[data-key="verifier"]>.anav-trigger,
+.anav[data-section="contre"] .anav-item[data-key="contre"]>.anav-trigger,
+.anav[data-section="refs"] .anav-item[data-key="refs"]>.anav-trigger,
+.anav[data-section="res"] .anav-item[data-key="res"]>.anav-trigger,
+.anav[data-section="apropos"] .anav-item[data-key="apropos"]>.anav-trigger{color:#22D3EE;background:rgba(34,211,238,.1)}
+@media (min-width:901px) and (max-width:1100px){.anav-inner{gap:12px}.anav-menu{gap:12px}.anav-trigger{padding:0 9px;font-size:13.5px}.anav-cta{padding:0 14px}}

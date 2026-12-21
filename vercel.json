@@ -1,0 +1,36 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/professionnels", "destination": "/chiffrage-dce-economiste", "statusCode": 301 },
+    { "source": "/professionnels.html", "destination": "/chiffrage-dce-economiste", "statusCode": 301 },
+    { "source": "/analyse-devis", "destination": "/relecture-dpgf-estimation", "statusCode": 301 },
+    { "source": "/analyse-devis.html", "destination": "/relecture-dpgf-estimation", "statusCode": 301 },
+    { "source": "/sur-mesure", "destination": "/", "statusCode": 301 },
+    { "source": "/sur-mesure.html", "destination": "/", "statusCode": 301 },
+    { "source": "/blog", "destination": "/ressources", "statusCode": 301 },
+    { "source": "/blog.html", "destination": "/ressources", "statusCode": 301 },
+    { "source": "/index", "destination": "/", "statusCode": 301 },
+    { "source": "/index.html", "destination": "/", "statusCode": 301 }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "DENY" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=(), payment=()" },
+        { "key": "Strict-Transport-Security", "value": "max-age=31536000" },
+        { "key": "Content-Security-Policy-Report-Only", "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://static.cloudflareinsights.com https://browser.sentry-cdn.com https://tally.so https://vercel.live; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; font-src 'self' data:; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://cloudflareinsights.com https://*.ingest.de.sentry.io https://formspree.io https://tally.so; frame-src https://tally.so https://vercel.live; form-action 'self' https://formspree.io; frame-ancestors 'none'; base-uri 'self'; object-src 'none'" }
+      ]
+    },
+    {
+      "source": "/assets/fonts/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    }
+  ]
+}

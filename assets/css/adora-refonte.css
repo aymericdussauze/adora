@@ -1,0 +1,194 @@
+/* ═══════════════════════════════════════════════════════════════════════
+   ADORA : composants des pages de la refonte (décembre 2026)
+   Charte Indigo Aurora. Chargé avec adora-fonts.css et adora-layout.css.
+   Aucun quadrillage sur les fonds bleus.
+   ═══════════════════════════════════════════════════════════════════════ */
+:root{--ink:#0D1025;--cyan:#22D3EE;--cyan-hover:#06B6D4;--iris:#A78BFA;--teal:#0E7490;--paper:#FAFAFC;--text:#1E1B4B;--mut:#475569;--mut2:#64748B;--rule:#E5E7F2;--mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;font-size:16px;line-height:1.7;color:var(--text);background:#fff;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto}
+a{color:var(--teal)}
+h1,h2,h3,h4{font-family:'Montserrat',sans-serif;color:var(--ink);line-height:1.15;margin:0}
+p{margin:0}
+.rf a:focus-visible,.rf summary:focus-visible,.rf button:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:6px}
+.rf-skip{position:absolute;left:-9999px;top:8px;z-index:200;background:var(--cyan);color:var(--ink);padding:10px 16px;border-radius:8px;font-weight:700}
+.rf-skip:focus{left:16px}
+.rf-container{max-width:1120px;margin:0 auto;padding:0 28px}
+.rf-mono{font-family:var(--mono)}
+
+/* Boutons */
+.rf-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:14px 24px;border-radius:10px;font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:16px;line-height:1.2;text-decoration:none;transition:background .2s,border-color .2s,transform .2s;cursor:pointer}
+.rf-btn-main{background:var(--cyan);color:var(--ink)!important;border:1px solid var(--cyan)}
+.rf-btn-main:hover{background:var(--cyan-hover);border-color:var(--cyan-hover);transform:translateY(-1px)}
+.rf-btn-line{color:#fff!important;border:1px solid rgba(255,255,255,.35);background:transparent}
+.rf-btn-line:hover{border-color:var(--cyan);background:rgba(34,211,238,.08)}
+.rf-btn-ink{background:var(--ink);color:#fff!important;border:1px solid var(--ink)}
+.rf-btn-ink:hover{background:#1B2150}
+.rf-btn-outline{color:var(--ink)!important;border:1px solid var(--ink);background:#fff}
+.rf-btn-outline:hover{background:var(--paper)}
+
+/* En-tête de page sombre */
+.rf-hero{background-color:var(--ink);background-image:radial-gradient(circle at 88% 0%,rgba(14,116,144,.30) 0%,rgba(13,16,37,0) 55%);color:#fff;padding:88px 0 96px}
+.rf-hero.is-compact{padding:56px 0 72px}
+.rf-hero-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.9fr);gap:56px;align-items:center}
+.rf-eyebrow{margin:0 0 20px;font-family:var(--mono);font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--cyan)}
+.rf-hero h1{color:#fff;font-weight:800;font-size:clamp(34px,4.6vw,58px);line-height:1.08;letter-spacing:-.01em;margin:0 0 24px}
+.rf-hero.is-compact h1{font-size:clamp(32px,4vw,48px)}
+.rf-hero h1 em{font-style:normal;color:var(--cyan)}
+.rf-lead{font-size:19px;line-height:1.6;color:#CBD5E1;max-width:620px;margin:0 0 34px}
+.rf-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:30px}
+.rf-trust{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:10px 28px;font-size:14px;color:#CBD5E1}
+.rf-trust li{position:relative;padding-left:18px}
+.rf-trust li::before{content:'';position:absolute;left:0;top:10px;width:9px;height:1.5px;background:var(--cyan)}
+.rf-aside{border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);border-radius:16px;padding:32px}
+.rf-aside-title{margin:0 0 20px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--iris)}
+.rf-kv{display:flex;flex-direction:column;gap:16px;margin:0;padding:0;list-style:none}
+.rf-kv li{display:flex;gap:14px;align-items:baseline;font-size:16px;color:#fff}
+.rf-kv b{font-family:var(--mono);font-weight:500;font-size:12px;color:var(--cyan);min-width:64px;flex:none}
+.rf-dim{display:block;width:100%;height:24px;margin-top:28px}
+.rf-dim-cap{margin:6px 0 0;text-align:center;font-family:var(--mono);font-size:12px;color:#CBD5E1}
+.rf-chips{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+.rf-chips li{font-family:var(--mono);font-size:13px;color:#fff;border:1px solid rgba(255,255,255,.2);border-radius:100px;padding:6px 14px}
+.rf-chips li strong{color:var(--cyan);font-weight:600}
+
+/* Fil d'Ariane (complète .abc d'adora-layout.css) */
+.rf-hero .abc{margin-bottom:28px}
+
+/* Sections */
+.rf-sec{padding:88px 0}
+.rf-sec.is-paper{background:var(--paper);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.rf-sec.is-dark{background:var(--ink);color:#fff;padding:80px 0}
+.rf-head{max-width:720px;margin-bottom:40px}
+.rf-kicker{display:block;margin:0 0 10px;font-family:var(--mono);font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.rf-head h2,.rf-h2{font-weight:800;font-size:clamp(28px,3.2vw,38px);line-height:1.15;margin:0 0 14px}
+.rf-head p{font-size:17px;color:var(--mut)}
+.rf-sec.is-dark .rf-head h2{color:#fff}
+.rf-sec.is-dark .rf-head p{color:#CBD5E1}
+.rf-prose{max-width:760px}
+.rf-prose p{margin:0 0 16px;font-size:16.5px}
+.rf-prose h3{font-size:21px;font-weight:800;margin:32px 0 10px}
+
+/* Grilles */
+.rf-grid{display:grid;gap:24px}
+.rf-grid.is-2{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.rf-grid.is-3{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.rf-grid.is-4{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:32px}
+
+/* Cartes */
+.rf-card{display:flex;flex-direction:column;gap:14px;background:#fff;border:1px solid var(--rule);border-radius:16px;padding:32px;min-width:0}
+.rf-card.is-accent{border-color:var(--cyan);box-shadow:0 0 0 3px rgba(34,211,238,.15)}
+.rf-num{font-family:var(--mono);font-size:13px;color:var(--teal)}
+.rf-card h3{font-weight:800;font-size:26px}
+.rf-card h3.is-small{font-size:20px}
+.rf-card-sub{font-weight:700;color:var(--text)}
+.rf-for{font-size:14px;color:var(--mut2)}
+.rf-list{margin:0;padding-left:20px;font-size:15px}
+.rf-list li{margin:0 0 4px}
+.rf-price{margin:auto 0 0;padding-top:16px;border-top:1px solid var(--rule);font-family:var(--mono);font-size:13.5px;color:var(--text)}
+.rf-more{font-weight:700;text-decoration:none}
+.rf-more:hover{text-decoration:underline;text-underline-offset:4px}
+
+/* Atouts */
+.rf-feat svg{display:block;width:32px;height:32px}
+.rf-feat h3{font-weight:700;font-size:19px;margin:12px 0 6px}
+.rf-feat p{font-size:15px;color:var(--mut)}
+
+/* Étapes */
+.rf-steps{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:24px}
+.rf-steps li{border-top:2px solid var(--cyan);padding-top:18px}
+.rf-step-n{font-family:var(--mono);font-size:13px;color:var(--teal);text-transform:uppercase}
+.rf-steps strong{display:block;margin:6px 0 0;font-size:18px;color:var(--ink)}
+.rf-steps p{margin:4px 0 0;font-size:15px;color:var(--mut)}
+
+/* Références */
+.rf-ref{display:flex;flex-direction:column;gap:12px;border:1px solid var(--rule);border-radius:16px;padding:28px;background:#fff}
+.rf-tag{font-family:var(--mono);font-size:12px;color:var(--teal);text-transform:uppercase;letter-spacing:.04em}
+.rf-ref strong{font-size:18px;color:var(--ink);line-height:1.35}
+.rf-ref p{font-size:15px;color:var(--mut)}
+.rf-badge{align-self:flex-start;margin-top:auto;font-size:12px;font-weight:600;color:#5B21B6;background:#F5F3FF;padding:4px 10px;border-radius:100px}
+
+/* Bandeau sombre en deux blocs */
+.rf-band-card{display:flex;flex-direction:column;gap:14px;border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:36px;min-width:0}
+.rf-band-card .rf-eyebrow{margin:0;color:var(--cyan)}
+.rf-band-card.is-iris .rf-eyebrow{color:var(--iris)}
+.rf-band-card h2{color:#fff;font-weight:800;font-size:30px;line-height:1.2}
+.rf-band-card p{color:#CBD5E1;font-size:16px;margin-bottom:8px}
+.rf-band-card .rf-btn{align-self:flex-start;margin-top:auto}
+
+/* FAQ */
+.rf-faq{max-width:860px;display:flex;flex-direction:column;gap:12px}
+.rf-faq details{background:#fff;border:1px solid var(--rule);border-radius:10px;padding:18px 22px}
+.rf-faq summary{font-weight:700;color:var(--ink);cursor:pointer}
+.rf-faq details p{margin:10px 0 0;font-size:15px;color:var(--mut)}
+
+/* Appel final */
+.rf-cta{border-radius:16px;border:1px solid rgba(34,211,238,.5);background:#ECFEFF;padding:48px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between}
+.rf-cta h2{font-weight:800;font-size:30px;line-height:1.2;margin:0 0 10px}
+.rf-cta p{font-size:17px}
+.rf-cta-btns{display:flex;flex-wrap:wrap;gap:12px}
+
+/* Tableaux */
+.rf-table-wrap{overflow-x:auto;border:1px solid var(--rule);border-radius:16px;background:#fff}
+.rf-table{width:100%;border-collapse:collapse;font-size:15px}
+.rf-table th,.rf-table td{padding:16px 20px;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule)}
+.rf-table thead th{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--teal);background:var(--paper)}
+.rf-table tr:last-child td{border-bottom:none}
+.rf-table td strong{color:var(--ink)}
+.rf-table .is-num{white-space:nowrap;font-family:var(--mono);color:var(--ink)}
+.rf-table-note{margin-top:14px;font-size:14px;color:var(--mut2)}
+
+/* Encadrés et listes */
+.rf-note{border-left:3px solid var(--cyan);background:var(--paper);border-radius:0 12px 12px 0;padding:24px 28px}
+.rf-note.is-iris{border-left-color:var(--iris);background:#F5F3FF}
+.rf-note h3{font-size:20px;font-weight:800;margin:0 0 8px}
+.rf-note p{font-size:15.5px;color:var(--text)}
+.rf-note p+p{margin-top:10px}
+.rf-checks{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.rf-checks li{position:relative;padding-left:30px;font-size:15.5px;line-height:1.55}
+.rf-checks li::before{content:'';position:absolute;left:0;top:3px;width:18px;height:18px;border-radius:50%;background:rgba(34,211,238,.22)}
+.rf-checks li::after{content:'';position:absolute;left:6px;top:6px;width:5px;height:9px;border:solid var(--teal);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.rf-checks.is-cols{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px 32px}
+.rf-x{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.rf-x li{position:relative;padding-left:26px;font-size:15.5px}
+.rf-x li::before{content:'';position:absolute;left:2px;top:11px;width:12px;height:2px;background:var(--mut2)}
+.rf-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+
+/* Phases */
+.rf-phases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin:0;padding:0;list-style:none}
+.rf-phases li{border:1px solid var(--rule);border-radius:12px;padding:20px;background:#fff}
+.rf-phases b{display:block;font-family:var(--mono);font-size:12px;font-weight:600;color:var(--teal);letter-spacing:.06em}
+.rf-phases strong{display:block;margin:4px 0 6px;color:var(--ink);font-size:17px}
+.rf-phases p{font-size:14.5px;color:var(--mut)}
+
+/* Formulaire */
+.rf-form-box{background:#fff;border:1px solid var(--rule);border-radius:16px;padding:32px;min-height:420px}
+.rf-form-box iframe{display:block;width:100%;border:0}
+.rf-contact-side{display:flex;flex-direction:column;gap:20px}
+.rf-contact-side .rf-note a{font-weight:700}
+
+/* Responsive */
+@media (max-width:960px){
+ .rf-hero-grid,.rf-split{grid-template-columns:1fr;gap:40px}
+ .rf-hero{padding:64px 0 72px}
+}
+@media (max-width:600px){
+ .rf-container{padding:0 18px}
+ .rf-sec{padding:64px 0}
+ .rf-card,.rf-band-card,.rf-aside,.rf-form-box{padding:24px}
+ .rf-cta{padding:28px}
+ .rf-lead{font-size:17px}
+ .rf-band-card h2,.rf-cta h2{font-size:25px}
+ .rf-ctas .rf-btn{width:100%}
+}
+@media (max-width:640px){
+ .rf-table thead{display:none}
+ .rf-table,.rf-table tbody,.rf-table tr,.rf-table td{display:block;width:100%}
+ .rf-table tr{padding:16px 18px;border-bottom:1px solid var(--rule)}
+ .rf-table tr:last-child{border-bottom:none}
+ .rf-table td{padding:4px 0;border:none}
+ .rf-table .is-num{margin-top:6px;font-size:15px;font-weight:600}
+}
+@media (prefers-reduced-motion:reduce){.rf *{transition:none!important}html{scroll-behavior:auto}}
+.rf-card.rf-kv li,.rf-card .rf-kv li{color:var(--text)}
+.rf-card.rf-kv b,.rf-card .rf-kv b{color:var(--teal);font-size:13px}

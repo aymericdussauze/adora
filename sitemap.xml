@@ -2,160 +2,166 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://adora-economie.fr/</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://adora-economie.fr/estimateur-outil.html</loc>
+    <loc>https://adora-economie.fr/chiffrage-devis-entreprise</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://adora-economie.fr/contre-chiffrage-travaux-litige</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://adora-economie.fr/relecture-dpgf-estimation</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://adora-economie.fr/chiffrage-dce-economiste</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://adora-economie.fr/estimateur-outil</loc>
     <lastmod>2026-04-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://adora-economie.fr/estimateur.html</loc>
+    <loc>https://adora-economie.fr/estimateur</loc>
     <lastmod>2026-04-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://adora-economie.fr/simulateur.html</loc>
+    <loc>https://adora-economie.fr/simulateur</loc>
     <lastmod>2026-04-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://adora-economie.fr/audit-avant-achat.html</loc>
+    <loc>https://adora-economie.fr/audit-avant-achat</loc>
     <lastmod>2026-04-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://adora-economie.fr/sur-mesure.html</loc>
-    <lastmod>2026-04-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://adora-economie.fr/blog.html</loc>
-    <lastmod>2026-04-22</lastmod>
+    <loc>https://adora-economie.fr/ressources</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://adora-economie.fr/prix-renovation-m2-2026.html</loc>
+    <loc>https://adora-economie.fr/prix-renovation-m2-2026</loc>
     <lastmod>2026-04-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://adora-economie.fr/audit-avant-achat-immobilier.html</loc>
+    <loc>https://adora-economie.fr/audit-avant-achat-immobilier</loc>
     <lastmod>2026-04-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://adora-economie.fr/maprimerenov-2026-bareme.html</loc>
+    <loc>https://adora-economie.fr/maprimerenov-2026-bareme</loc>
     <lastmod>2026-04-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://adora-economie.fr/pieges-devis-artisans.html</loc>
+    <loc>https://adora-economie.fr/pieges-devis-artisans</loc>
     <lastmod>2026-04-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://adora-economie.fr/15-lots-tce-expliques-particulier.html</loc>
+    <loc>https://adora-economie.fr/15-lots-tce-expliques-particulier</loc>
     <lastmod>2026-04-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://adora-economie.fr/choisir-sa-gamme-renovation.html</loc>
+    <loc>https://adora-economie.fr/choisir-sa-gamme-renovation</loc>
     <lastmod>2026-04-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://adora-economie.fr/a-propos.html</loc>
+    <loc>https://adora-economie.fr/a-propos</loc>
     <lastmod>2026-04-22</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://adora-economie.fr/professionnels.html</loc>
-    <lastmod>2026-04-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://adora-economie.fr/analyse-devis.html</loc>
-    <lastmod>2026-10-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://adora-economie.fr/benchmark-honoraires.html</loc>
+    <loc>https://adora-economie.fr/benchmark-honoraires</loc>
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://adora-economie.fr/partenaires.html</loc>
+    <loc>https://adora-economie.fr/partenaires</loc>
     <lastmod>2026-04-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://adora-economie.fr/contact.html</loc>
-    <lastmod>2026-04-22</lastmod>
+    <loc>https://adora-economie.fr/contact</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://adora-economie.fr/mentions-legales.html</loc>
+    <loc>https://adora-economie.fr/mentions-legales</loc>
     <lastmod>2026-04-22</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://adora-economie.fr/politique-confidentialite.html</loc>
+    <loc>https://adora-economie.fr/politique-confidentialite</loc>
     <lastmod>2026-04-22</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://adora-economie.fr/cgv.html</loc>
+    <loc>https://adora-economie.fr/cgv</loc>
     <lastmod>2026-04-22</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://adora-economie.fr/diagnostic-parasitaire-negociation.html</loc>
+    <loc>https://adora-economie.fr/diagnostic-parasitaire-negociation</loc>
     <lastmod>2026-04-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://adora-economie.fr/dpgf-comparable-consultation.html</loc>
+    <loc>https://adora-economie.fr/dpgf-comparable-consultation</loc>
     <lastmod>2026-09-02</lastmod><changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-<url>
-  <loc>https://adora-economie.fr/erreur-quantitatif-dce.html</loc>
+  <url>
+  <loc>https://adora-economie.fr/erreur-quantitatif-dce</loc>
   <lastmod>2026-09-02</lastmod><changefreq>monthly</changefreq>
   <priority>0.7</priority>
 </url>
-<url>
-  <loc>https://adora-economie.fr/rapport-analyse-offres-mapa.html</loc>
+  <url>
+  <loc>https://adora-economie.fr/rapport-analyse-offres-mapa</loc>
   <lastmod>2026-09-02</lastmod>
   <changefreq>monthly</changefreq>
   <priority>0.7</priority>
 </url>
-<url>
-  <loc>https://adora-economie.fr/honoraires-economiste-mission-moe.html</loc>
+  <url>
+  <loc>https://adora-economie.fr/honoraires-economiste-mission-moe</loc>
   <lastmod>2026-09-02</lastmod>
   <changefreq>monthly</changefreq>
   <priority>0.7</priority>
