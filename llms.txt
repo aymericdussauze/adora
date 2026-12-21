@@ -6,7 +6,7 @@
 
 - [Chiffrer](https://adora-economie.fr/chiffrage-dce-economiste): Estimations par phase, métrés, CCTP, DPGF, DQE, BPU et analyse des offres pour les architectes et maîtres d'œuvre, en marché public ou privé. Forfait sur une base de 420 € par jour, proposition sous 48 heures.
 - [Vérifier](https://adora-economie.fr/relecture-dpgf-estimation): Relecture critique d'une DPGF, d'une estimation ou d'un devis avant consultation : lots manquants, quantités, postes à risque, note hiérarchisée. À partir de 750 € pour une DPGF tous corps d'état.
-- [Contre-chiffrer](https://adora-economie.fr/contre-chiffrage-travaux-litige): Revue critique (630 €) ou revue et contre-chiffrage (1 050 €) des chiffrages en présence, note signée versable au dossier, sous 5 à 10 jours ouvrés. Ce n'est pas une expertise judiciaire.
+- [Contre-chiffrer](https://adora-economie.fr/contre-chiffrage-travaux-litige): Relecture des chiffrages existants (630 €) ou relecture et nouveau chiffrage complet (1 050 €), note signée versable au dossier, sous 5 à 10 jours ouvrés. Ce n'est pas une expertise judiciaire.
 - [Devis d'entreprise](https://adora-economie.fr/chiffrage-devis-entreprise): Métré et chiffrage des devis d'une entreprise du bâtiment, livrés sous son en-tête, au forfait par dossier.
 
 ## Par public
