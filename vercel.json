@@ -12,24 +12,63 @@
     { "source": "/blog", "destination": "/ressources", "statusCode": 301 },
     { "source": "/blog.html", "destination": "/ressources", "statusCode": 301 },
     { "source": "/index", "destination": "/", "statusCode": 301 },
-    { "source": "/index.html", "destination": "/", "statusCode": 301 }
+    { "source": "/index.html", "destination": "/", "statusCode": 301 },
+    { "source": "/simulateur", "destination": "/particuliers", "statusCode": 301 },
+    { "source": "/simulateur.html", "destination": "/particuliers", "statusCode": 301 },
+    { "source": "/maprimerenov-2026-bareme", "destination": "/particuliers", "statusCode": 301 },
+    { "source": "/maprimerenov-2026-bareme.html", "destination": "/particuliers", "statusCode": 301 },
+    { "source": "/estimateur", "destination": "/estimateur-outil", "statusCode": 301 },
+    { "source": "/estimateur.html", "destination": "/estimateur-outil", "statusCode": 301 },
+    { "source": "/audit-formulaire", "destination": "/contact", "statusCode": 301 },
+    { "source": "/audit-formulaire.html", "destination": "/contact", "statusCode": 301 },
+    { "source": "/paiement-reussi", "destination": "/", "statusCode": 301 },
+    { "source": "/paiement-reussi.html", "destination": "/", "statusCode": 301 },
+    { "source": "/paiement-reussi-devis", "destination": "/contact", "statusCode": 301 },
+    { "source": "/paiement-reussi-devis.html", "destination": "/contact", "statusCode": 301 },
+    { "source": "/paiement-reussi-benchmark", "destination": "/benchmark-honoraires", "statusCode": 301 },
+    { "source": "/paiement-reussi-benchmark.html", "destination": "/benchmark-honoraires", "statusCode": 301 },
+    { "source": "/mon-rapport", "destination": "/estimateur-outil", "statusCode": 301 },
+    { "source": "/mon-rapport.html", "destination": "/estimateur-outil", "statusCode": 301 },
+    { "source": "/partenaires", "destination": "/a-propos#partenaires", "statusCode": 301 },
+    { "source": "/partenaires.html", "destination": "/a-propos#partenaires", "statusCode": 301 }
   ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "DENY" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=(), payment=()" },
-        { "key": "Strict-Transport-Security", "value": "max-age=31536000" },
-        { "key": "Content-Security-Policy-Report-Only", "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://static.cloudflareinsights.com https://browser.sentry-cdn.com https://tally.so https://vercel.live; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; font-src 'self' data:; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://cloudflareinsights.com https://*.ingest.de.sentry.io https://formspree.io https://tally.so; frame-src https://tally.so https://vercel.live; form-action 'self' https://formspree.io; frame-ancestors 'none'; base-uri 'self'; object-src 'none'" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=()"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000"
+        },
+        {
+          "key": "Content-Security-Policy-Report-Only",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://static.cloudflareinsights.com https://browser.sentry-cdn.com https://tally.so https://vercel.live; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; font-src 'self' data:; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://cloudflareinsights.com https://*.ingest.de.sentry.io https://formspree.io https://tally.so; frame-src https://tally.so https://vercel.live; form-action 'self' https://formspree.io; frame-ancestors 'none'; base-uri 'self'; object-src 'none'"
+        }
       ]
     },
     {
       "source": "/assets/fonts/(.*)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
       ]
     }
   ]

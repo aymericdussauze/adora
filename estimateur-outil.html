@@ -321,7 +321,7 @@ input,select{font-family:inherit}
   "@type": "WebApplication",
   "name": "Estimateur de travaux ADORA",
   "url": "https://adora-economie.fr/estimateur-outil",
-  "description": "Estimateur en ligne gratuit qui chiffre un projet de rénovation poste par poste (15 lots TCE) à partir de la surface, du niveau de gamme et de la zone géographique. Rapport PDF détaillé disponible pour 49 €.",
+  "description": "Estimateur en ligne gratuit qui chiffre un projet de rénovation poste par poste (15 lots TCE) à partir de la surface, du niveau de gamme et de la zone géographique.",
   "applicationCategory": "BusinessApplication",
   "operatingSystem": "Web",
   "browserRequirements": "Requires JavaScript",
@@ -363,7 +363,7 @@ input,select{font-family:inherit}
       <li class="anav-item" data-key="chiffrer"><a href="/chiffrage-dce-economiste" class="anav-trigger">Chiffrer</a></li>
       <li class="anav-item" data-key="verifier"><a href="/relecture-dpgf-estimation" class="anav-trigger">Vérifier</a></li>
       <li class="anav-item" data-key="contre"><a href="/contre-chiffrage-travaux-litige" class="anav-trigger">Contre-chiffrer</a></li>
-      <li class="anav-item" data-key="refs"><a href="/#references" class="anav-trigger">Références</a></li>
+      <li class="anav-item" data-key="refs"><a href="/references" class="anav-trigger">Références</a></li>
       <li class="anav-item" data-key="res"><a href="/ressources" class="anav-trigger">Ressources</a></li>
       <li class="anav-item" data-key="apropos"><a href="/a-propos" class="anav-trigger">À propos</a></li>
     </ul>
@@ -372,6 +372,7 @@ input,select{font-family:inherit}
 </div>
 </nav>
 <!-- /ADORA NAV -->
+<div class="apart-banner" role="note"><div class="apart-banner-inner"><span>Vous êtes particulier ? ADORA travaille surtout avec les professionnels et sur les dossiers à enjeu.</span><a href="/particuliers">Ce que je peux faire pour vous</a></div></div>
 
 <!-- PAGE HERO -->
 <section style="background:#0D1025;padding:48px 0 40px;text-align:center;color:#fff">
@@ -665,7 +666,7 @@ input,select{font-family:inherit}
         <button class="lead-gate-btn" onclick="unlockWithEmail()">Voir mes résultats →</button>
       </div>
       <div class="lead-gate-error" id="leadError">Adresse email invalide.</div>
-      <div class="lead-gate-trust"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg> Pas de spam. Vos données restent confidentielles.</div>
+      <div class="lead-gate-trust"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg> Pas de spam : votre email et votre estimation me sont transmis, sans autre usage sans votre accord. <a href="/politique-confidentialite">Confidentialité</a></div>
     </div>
 
     <!-- Contenu gated — visible uniquement après capture email -->
@@ -673,7 +674,7 @@ input,select{font-family:inherit}
 
     <div class="good-news">
       <div class="good-news-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5L12 3zM5 19l1 3 1-3 3-1-3-1-1-3-1 3-3 1 3 1z"/></svg></div>
-      <div class="good-news-text"><strong>Bonne nouvelle :</strong> votre projet semble éligible à plusieurs aides d'État. Le montant sera détaillé dans votre rapport.</div>
+      <div class="good-news-text"><strong>Bonne nouvelle :</strong> votre projet semble éligible à des aides d'État. Un conseiller <a href="https://france-renov.gouv.fr/" target="_blank" rel="noopener">France Rénov'</a> peut en estimer le montant, gratuitement.</div>
     </div>
 
     <div class="section-hdr">
@@ -698,108 +699,25 @@ input,select{font-family:inherit}
       </div>
     </div>
 
-    <!-- PAYWALL STATE -->
+    <!-- SUITE : aiguillage (le rapport payant est retiré depuis décembre 2026) -->
     <div id="paywall">
       <div class="section-hdr">
-        <div class="section-hdr-label">Rapport détaillé</div>
-        <div class="section-hdr-title">Ce que vous obtenez avec votre rapport</div>
-        <div class="section-hdr-sub">3 blocs supplémentaires qui font la différence lors d'une consultation d'entreprises.</div>
+        <div class="section-hdr-label">Et ensuite ?</div>
+        <div class="section-hdr-title">Cette fourchette est un ordre de grandeur</div>
+        <div class="section-hdr-sub">Pour un chiffre qui engage, il faut des plans, des quantités mesurées et un descriptif. Selon votre situation :</div>
       </div>
-
       <div class="lock-grid">
         <div class="lock-card">
-          <div class="lock-badge">Verrouillé</div>
-          <div class="lock-card-head">
-            <div class="lock-icon"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg></div>
-            <div>
-              <div class="lock-card-title">Détail budget par lot (15 postes)</div>
-              <div class="lock-card-sub">Gros œuvre, menuiseries, plomberie, électricité…</div>
-            </div>
-          </div>
-          <div class="lock-blur">
-            <div class="lock-blur-row"><span>Gros œuvre / Maçonnerie</span><strong>X XXX €</strong></div>
-            <div class="lock-blur-row"><span>Plomberie / Sanitaires</span><strong>X XXX €</strong></div>
-            <div class="lock-blur-row"><span>Électricité</span><strong>X XXX €</strong></div>
-            <div class="lock-blur-row"><span>Menuiseries extérieures</span><strong>X XXX €</strong></div>
-          </div>
+          <div class="lock-card-head"><div><div class="lock-card-title">Un architecte suit votre projet</div><div class="lock-card-sub">Il peut m'envoyer la DPGF ou les devis à relire avant la signature des marchés.</div></div></div>
+          <p style="margin:14px 0 0"><a href="/relecture-dpgf-estimation" style="font-weight:700">La relecture de DPGF →</a></p>
         </div>
-
         <div class="lock-card">
-          <div class="lock-badge">Verrouillé</div>
-          <div class="lock-card-head">
-            <div class="lock-icon"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg></div>
-            <div>
-              <div class="lock-card-title">Montant exact des aides</div>
-              <div class="lock-card-sub">MaPrimeRénov', CEE, éco-PTZ, TVA réduite</div>
-            </div>
-          </div>
-          <div class="lock-blur">
-            <div class="lock-blur-row"><span>MaPrimeRénov'</span><strong>X XXX €</strong></div>
-            <div class="lock-blur-row"><span>CEE (Prime énergie)</span><strong>X XXX €</strong></div>
-            <div class="lock-blur-row"><span>Éco-PTZ</span><strong>XX XXX €</strong></div>
-            <div class="lock-blur-row"><span>TVA 5,5% (économie)</span><strong>X XXX €</strong></div>
-          </div>
+          <div class="lock-card-head"><div><div class="lock-card-title">Votre devis ou votre chantier est contesté</div><div class="lock-card-sub">Je refais le chiffrage sur pièces et vous remets une note signée.</div></div></div>
+          <p style="margin:14px 0 0"><a href="/contre-chiffrage-travaux-litige" style="font-weight:700">Le contre-chiffrage →</a></p>
         </div>
-
         <div class="lock-card">
-          <div class="lock-badge">Verrouillé</div>
-          <div class="lock-card-head">
-            <div class="lock-icon"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg></div>
-            <div>
-              <div class="lock-card-title">3 points de vigilance technique</div>
-              <div class="lock-card-sub">Alertes métier personnalisées sur votre projet</div>
-            </div>
-          </div>
-          <div class="lock-blur">
-            <div class="lock-blur-row"><span>⚠ Risque amiante</span><strong>Diagnostic obligatoire</strong></div>
-            <div class="lock-blur-row"><span>⚠ Structure porteuse</span><strong>Avis BE à solliciter</strong></div>
-            <div class="lock-blur-row"><span>⚠ Évacuations</span><strong>Mise aux normes</strong></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="checkout">
-        <div class="checkout-price-badge">49 €<small>TTC · unique</small></div>
-        <div class="checkout-label">Rapport complet</div>
-        <div class="checkout-title">Obtenez votre rapport d'estimation détaillé</div>
-        <div class="checkout-sub">Un document professionnel de 8 pages, que vous pouvez partager avec votre banquier, votre notaire ou vos artisans.</div>
-        
-        <ul class="checkout-features">
-          <li><strong>Budget détaillé par lot</strong> — 15 postes chiffrés avec fourchettes basse/haute</li>
-          <li><strong>Montant exact des aides</strong> — MaPrimeRénov', CEE, éco-PTZ, TVA 5,5%</li>
-          <li><strong>3 points de vigilance technique</strong> — alertes métier sur votre projet</li>
-          <li><strong>Rapport PDF brandé ADORA</strong> — envoyé sous 15 minutes par email</li>
-        </ul>
-        
-        <div class="checkout-form">
-          <div class="checkout-form-row">
-            <input type="text" class="checkout-input" id="prenom" placeholder="Prénom" autocomplete="given-name">
-            <input type="email" class="checkout-input" id="email" placeholder="votre@email.com" autocomplete="email">
-          </div>
-          <button class="checkout-cta" id="payBtn" onclick="proceedToPayment()">
-            Obtenir mon rapport — 49 € →
-          </button>
-        </div>
-        
-        <div class="checkout-trust">
-          <span class="checkout-trust-item">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg>
-            Paiement sécurisé Stripe
-          </span>
-          <span class="checkout-trust-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="1" y="4" width="22" height="16" rx="2"/><path d="M1 10h22"/></svg> CB</span>
-          <span class="checkout-trust-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2c-2 0-3 1-3 1s-1-1-3-1C3 2 1 5 1 8c0 6 11 14 11 14s11-8 11-14c0-3-2-6-5-6-2 0-3 1-3 1s-1-1-3-1z"/></svg> Apple Pay</span>
-          <span class="checkout-trust-item">🅶 Google Pay</span>
-        </div>
-        
-        <div class="checkout-steps">
-          <div class="checkout-step">
-            <div class="checkout-step-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="1" y="4" width="22" height="16" rx="2"/><path d="M1 10h22"/></svg></div>
-            <div class="checkout-step-label"><strong style="color:#fff;font-size:12px;display:block;margin-bottom:2px">1. Paiement</strong>En 30 secondes sur Stripe</div>
-          </div>
-          <div class="checkout-step">
-            <div class="checkout-step-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg></div>
-            <div class="checkout-step-label"><strong style="color:#fff;font-size:12px;display:block;margin-bottom:2px">2. Résultats</strong>Affichage immédiat + PDF</div>
-          </div>
+          <div class="lock-card-head"><div><div class="lock-card-title">Vous achetez un bien ancien</div><div class="lock-card-sub">J'analyse le dossier du bien et je chiffre les travaux à prévoir avant la signature.</div></div></div>
+          <p style="margin:14px 0 0"><a href="/audit-avant-achat" style="font-weight:700">L'audit avant achat →</a></p>
         </div>
       </div>
     </div>
@@ -850,12 +768,12 @@ input,select{font-family:inherit}
     <p class="afoot-title">Vous êtes</p>
     <a href="/chiffrage-dce-economiste#architectes">Architecte ou maître d'œuvre</a>
     <a href="/chiffrage-devis-entreprise">Entreprise du bâtiment</a>
-    <a href="/contre-chiffrage-travaux-litige#avocats">Avocat</a>
-    <a href="/chiffrage-dce-economiste#confreres">Économiste ou BET</a>
+    <a href="/avocats-contentieux-construction">Avocat</a>
+    <a href="/economiste-sous-traitance">Économiste ou BET</a>
   </div>
   <div class="afoot-col">
     <p class="afoot-title">ADORA</p>
-    <a href="/#references">Références</a>
+    <a href="/references">Références</a>
     <a href="/ressources">Ressources</a>
     <a href="/a-propos">À propos</a>
     <a href="/contact">Envoyer votre dossier</a>
@@ -867,7 +785,7 @@ input,select{font-family:inherit}
     <a href="https://cal.com/aymeric-adora/decouverte" target="_blank" rel="noopener">Réserver 15 min</a>
   </div>
 </div>
-<div class="afoot-legal">© 2026 ADORA · EI Aymeric Dussauze · SIRET 532 886 918 00020 · TVA non applicable, art. 293 B du CGI<br><a href="/mentions-legales">Mentions légales</a> · <a href="/politique-confidentialite">Confidentialité</a> · <a href="/cgv">CGV</a> · <button type="button" class="adora-cmp-footer-link" onclick="if(window.adoraConsent)window.adoraConsent.show()">Gérer mes cookies</button> · <a href="/estimateur">Vous êtes particulier ?</a></div>
+<div class="afoot-legal">© 2026 ADORA · EI Aymeric Dussauze · SIRET 532 886 918 00020 · TVA non applicable, art. 293 B du CGI<br><a href="/mentions-legales">Mentions légales</a> · <a href="/politique-confidentialite">Confidentialité</a> · <a href="/cgv">CGV</a> · <button type="button" class="adora-cmp-footer-link" onclick="if(window.adoraConsent)window.adoraConsent.show()">Gérer mes cookies</button> · <a href="/particuliers">Vous êtes particulier ?</a></div>
 </footer>
 <!-- /ADORA FOOTER -->
 
@@ -1210,24 +1128,9 @@ function unlockWithEmail() {
     })
   }).catch(() => {});
   
-  // ═══ 2. Séquence A — Worker Resend (fire & forget) ═══
-  // Trigger A1 immédiat + scheduling A2-A5 (J+1, J+3, J+7, J+29)
-  // A6 (J+90) sera gérée plus tard via Cloudflare Cron Trigger
-  fetch("https://adora-resend-sequence-a.aymericdussauze.workers.dev/sequence-a", {
-    method: "POST",
-    headers: {"Content-Type":"application/json"},
-    body: JSON.stringify({
-      email,
-      firstName,
-      deptNom: DEPT_NAMES[STATE.dept] || "",
-      surface: STATE.surface,
-      estimateMid: r.totalMid
-    })
-  }).catch(() => {});
-  
   // ═══ 3. Tracking GA4 ═══
   if (typeof gtag === "function") {
-    gtag("event", "generate_lead", { value: 49, currency: "EUR", source: "estimateur_email" });
+    gtag("event", "generate_lead", { source: "estimateur_email" });
   }
   
   // ═══ 4. Affichage contenu gated ═══
@@ -1590,7 +1493,7 @@ function renderUnlocked() {
     <div class="aides-row"><span>Éco-PTZ (prêt à 0%)</span><strong>jusqu\'à ${euros(aidesEstimee.ecoptz)}</strong></div>
     <div class="aides-row"><span>TVA réduite 5,5% (économie)</span><strong>${euros(aidesEstimee.tva)}</strong></div>
     <div class="aides-total"><span>Total aides estimé</span><span class="aides-total-val">${euros(aidesEstimee.total)}</span></div>
-    <p style="font-size:12px;color:var(--muted);margin-top:14px;line-height:1.5">Montants indicatifs. Pour un calcul précis selon vos revenus, utilisez le <a href="/simulateur" style="color:var(--accent-deep);font-weight:600;text-decoration:underline">simulateur d\'aides détaillé</a>.</p>
+    <p style="font-size:12px;color:var(--muted);margin-top:14px;line-height:1.5">Montants indicatifs. Pour un calcul précis selon vos revenus, utilisez le <a href="https://france-renov.gouv.fr/" target="_blank" rel="noopener" style="color:var(--accent-deep);font-weight:600;text-decoration:underline">service public France Rénov\'</a>.</p>
   `;
 }
 

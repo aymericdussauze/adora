@@ -1,52 +1,50 @@
-# ADORA — Économiste de la construction
+# ADORA, économiste de la construction
 
-> Cabinet indépendant d'économie de la construction basé à Louviers (Normandie),
-> intervenant en Eure (27), Seine-Maritime (76) et Île-de-France. Estimations
-> tous corps d'état (TCE), CCTP, DPGF, AMO et audits avant achat immobilier
-> pour particuliers, architectes, BET et maîtres d'ouvrage. Outils en ligne
-> gratuits (estimateur de travaux, simulateur d'aides MaPrimeRénov').
-> Fondé par Aymeric Dussauze.
+> Cabinet indépendant d'économie de la construction, fondé par Aymeric Dussauze et basé à Louviers (Eure, Normandie). Trois offres, sur pièces, partout en France : chiffrer (CCTP, DPGF, estimations, analyse des offres) pour les maîtres d'œuvre, vérifier (relecture de DPGF, d'estimation ou de devis), contre-chiffrer (avis technique et chiffrage indépendant pour les dossiers en litige et leurs avocats). Chiffrage de devis à façon pour les entreprises du bâtiment. Aucun lien commercial avec les entreprises de travaux.
 
-## Pages-piliers
+## Offres
 
-- [Accueil](https://adora-economie.fr/): Présentation des services et outils gratuits.
-- [À propos](https://adora-economie.fr/a-propos.html): Méthode et parcours d'Aymeric Dussauze, économiste de la construction.
-- [Contact](https://adora-economie.fr/contact.html): Devis gratuit, réponse sous 24 h.
+- [Chiffrer](https://adora-economie.fr/chiffrage-dce-economiste): Estimations par phase, métrés, CCTP, DPGF, DQE, BPU et analyse des offres pour les architectes et maîtres d'œuvre, en marché public ou privé. Forfait sur une base de 420 € par jour, proposition sous 48 heures.
+- [Vérifier](https://adora-economie.fr/relecture-dpgf-estimation): Relecture critique d'une DPGF, d'une estimation ou d'un devis avant consultation : lots manquants, quantités, postes à risque, note hiérarchisée. À partir de 750 € pour une DPGF tous corps d'état.
+- [Contre-chiffrer](https://adora-economie.fr/contre-chiffrage-travaux-litige): Revue critique (630 €) ou revue et contre-chiffrage (1 050 €) des chiffrages en présence, note signée versable au dossier, sous 5 à 10 jours ouvrés. Ce n'est pas une expertise judiciaire.
+- [Devis d'entreprise](https://adora-economie.fr/chiffrage-devis-entreprise): Métré et chiffrage des devis d'une entreprise du bâtiment, livrés sous son en-tête, au forfait par dossier.
 
-## Services
+## Par public
 
-- [Analyse de devis](https://adora-economie.fr/analyse-devis.html): Avis d'économiste sur un devis de travaux de rénovation jusqu'à 30 000 € TTC (prix poste par poste, oublis, points flous, questions à poser à l'artisan). 39 €, avis sous 3 jours ouvrés, partout en France.
-- [Audit avant achat immobilier](https://adora-economie.fr/audit-avant-achat.html): Analyse économiste avant signature, 499 €. Pour acheteurs en Normandie et IDF.
-- [Accompagnement sur mesure](https://adora-economie.fr/sur-mesure.html): Estimation détaillée, CCTP/DPGF, suivi de chantier. À partir de 990 €.
-- [Offre professionnels](https://adora-economie.fr/professionnels.html): Renfort économiste pour architectes, BET et maîtres d'ouvrage.
-- [Benchmark des honoraires en marché public](https://adora-economie.fr/benchmark-honoraires.html): Rapport PDF et classeur Excel, 4 472 marchés publics d'architecture et d'ingénierie (CPV 71) en Île-de-France et Normandie, fourchettes p10 à p90 par typologie et par département. 79 € (prix de lancement, 20 premiers exemplaires), puis 129 €. Livraison immédiate par email.
+- [Avocats](https://adora-economie.fr/avocats-contentieux-construction): Chiffrage et contre-chiffrage pour les contentieux de la construction (VEFA, malfaçons, expertise à actualiser), avec la liste des pièces à réunir en PDF.
+- [Économistes et BET](https://adora-economie.fr/economiste-sous-traitance): Renfort en sous-traitance, en marque blanche si besoin.
+- [Particuliers](https://adora-economie.fr/particuliers): Litige, achat d'un bien ancien, projet suivi par un architecte ou premier budget.
 
-## Outils gratuits
+## Pages de référence
 
-- [Estimateur de travaux](https://adora-economie.fr/estimateur-outil.html): Estimation par 15 lots techniques, gratuit. Rapport PDF complet 49 €.
-- [Simulateur d'aides](https://adora-economie.fr/simulateur.html): MaPrimeRénov' 2026, CEE, éco-PTZ, TVA réduite 5,5 %.
+- [Accueil](https://adora-economie.fr/)
+- [Références](https://adora-economie.fr/references): Quatre dossiers récents présentés sans nom.
+- [À propos](https://adora-economie.fr/a-propos): Parcours, méthode, indépendance et zones d'intervention d'Aymeric Dussauze.
+- [Envoyer votre dossier](https://adora-economie.fr/contact): Devis forfaitaire sous 2 jours ouvrés.
 
-## Articles de référence
+## Ressources pour les professionnels
 
-- [Audit avant achat immobilier : ce qu'un économiste voit que les diagnostics ne montrent pas](https://adora-economie.fr/audit-avant-achat-immobilier.html): Méthodologie de l'audit économiste, différences avec les diagnostics obligatoires.
-- [Prix rénovation au m² en 2026, poste par poste](https://adora-economie.fr/prix-renovation-m2-2026.html): Fourchettes par lot TCE, coefficients régionaux Normandie et IDF, sources Batichiffrage 2026.
-- [MaPrimeRénov' 2026 : barème, plafonds, éligibilité](https://adora-economie.fr/maprimerenov-2026-bareme.html): Barème actualisé, plafonds de ressources ANAH, articulation avec CEE et éco-PTZ.
-- [7 pièges des devis d'artisans en 2026](https://adora-economie.fr/pieges-devis-artisans.html): Mentions obligatoires, postes flous, cas de litige.
-- [Les 15 lots TCE expliqués à un particulier](https://adora-economie.fr/15-lots-tce-expliques-particulier.html): Découpage chantier, ratios Batichiffrage, exemple chiffré 120 m².
-- [Choisir sa gamme de rénovation : éco, standard, confort, haut de gamme](https://adora-economie.fr/choisir-sa-gamme-renovation.html): Critères de choix, ratios par gamme, exemple chiffré.
-- [Diagnostic parasitaire : comment négocier le prix d'achat](https://adora-economie.fr/diagnostic-parasitaire-negociation.html): Méthode de décote 5-20 % sur la base d'un diag défavorable.
+- [Benchmark des honoraires en marché public 2026](https://adora-economie.fr/benchmark-honoraires): 4 472 marchés publics d'architecture et d'ingénierie (CPV 71) attribués en Île-de-France et en Normandie, fourchettes p10 à p90 par typologie et par département. Gratuit, envoyé par e-mail.
+- [Honoraires d'économiste : qui les provisionne dans la mission de maîtrise d'œuvre ?](https://adora-economie.fr/honoraires-economiste-mission-moe)
+- [Analyse des offres en MAPA : six pièges du rapport d'analyse](https://adora-economie.fr/rapport-analyse-offres-mapa)
+- [Structurer une DPGF pour que les offres soient comparables](https://adora-economie.fr/dpgf-comparable-consultation)
+- [Ce que coûte réellement une erreur de quantitatif au DCE](https://adora-economie.fr/erreur-quantitatif-dce)
 
-## Articles pour les professionnels
+## Ressources pour les particuliers
 
-- [Honoraires d'économiste : qui les provisionne dans la mission de maîtrise d'œuvre ?](https://adora-economie.fr/honoraires-economiste-mission-moe.html): Où se loge la charge d'économie dans chaque phase de la mission MOE, les trois montages possibles.
-- [Analyse des offres en MAPA : six pièges du rapport d'analyse](https://adora-economie.fr/rapport-analyse-offres-mapa.html): Formule de notation, périmètres différents, offre anormalement basse, PSE, traçabilité.
-- [Comment structurer un DPGF pour que les offres soient réellement comparables](https://adora-economie.fr/dpgf-comparable-consultation.html): Numérotation miroir du CCTP, unités mesurables, options hors total, aléas cadrés.
-- [Ce que coûte réellement une erreur de quantitatif au DCE](https://adora-economie.fr/erreur-quantitatif-dce.html): Propagation d'une erreur de quantité jusqu'au chantier et quatre contrôles pour l'arrêter.
+- [Estimateur de travaux](https://adora-economie.fr/estimateur-outil): Ordre de grandeur gratuit en 15 lots, avec le coefficient du département.
+- [Audit avant achat](https://adora-economie.fr/audit-avant-achat): Analyse sur documents d'un bien ancien avant son acquisition, 499 €.
+- [Prix de la rénovation au m² en 2026](https://adora-economie.fr/prix-renovation-m2-2026)
+- [7 pièges des devis d'artisans](https://adora-economie.fr/pieges-devis-artisans)
+- [Choisir sa gamme de rénovation](https://adora-economie.fr/choisir-sa-gamme-renovation)
+- [Les 15 lots tous corps d'état expliqués](https://adora-economie.fr/15-lots-tce-expliques-particulier)
+- [Diagnostic parasitaire : négocier le prix d'achat](https://adora-economie.fr/diagnostic-parasitaire-negociation)
+- [Audit avant achat immobilier : ce qu'analyse un économiste](https://adora-economie.fr/audit-avant-achat-immobilier)
 
 ## Méta
 
-- Auteur principal : Aymeric Dussauze, économiste de la construction.
-- Zone d'intervention : Louviers (27400), Normandie (Eure, Seine-Maritime), Île-de-France.
-- Contact : voir [/contact](https://adora-economie.fr/contact.html).
-- Profil LinkedIn : https://www.linkedin.com/in/aymericdussauze/
+- Auteur : Aymeric Dussauze, économiste de la construction.
+- Zone d'intervention : Normandie (Eure, Seine-Maritime), Île-de-France, et à distance partout en France.
+- Contact : contact@adora-economie.fr, 06 72 01 07 67.
+- LinkedIn : https://www.linkedin.com/in/aymericdussauze/
 - Sitemap : https://adora-economie.fr/sitemap.xml

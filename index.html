@@ -24,6 +24,7 @@
 <link rel="stylesheet" href="/assets/css/adora-layout.css">
 <link rel="stylesheet" href="/assets/css/adora-refonte.css">
 <script src="/assets/js/adora-layout.js" defer></script>
+<script src="/assets/js/adora-forms.js" defer></script>
 <link rel="stylesheet" href="/assets/css/adora-cmp.css">
 <script src="/assets/js/adora-cmp.js"></script>
 <script type="application/ld+json">
@@ -117,14 +118,6 @@
       "@type": "Answer",
       "text": "Oui. Elles servent uniquement à la mission et ne sont transmises à personne."
      }
-    },
-    {
-     "@type": "Question",
-     "name": "Êtes-vous assuré ?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "[À COMPLÉTER : assureur et garanties RC Pro, après vérification de la couverture des avis techniques en contentieux]"
-     }
     }
    ]
   }
@@ -144,7 +137,7 @@
       <li class="anav-item" data-key="chiffrer"><a href="/chiffrage-dce-economiste" class="anav-trigger">Chiffrer</a></li>
       <li class="anav-item" data-key="verifier"><a href="/relecture-dpgf-estimation" class="anav-trigger">Vérifier</a></li>
       <li class="anav-item" data-key="contre"><a href="/contre-chiffrage-travaux-litige" class="anav-trigger">Contre-chiffrer</a></li>
-      <li class="anav-item" data-key="refs"><a href="/#references" class="anav-trigger">Références</a></li>
+      <li class="anav-item" data-key="refs"><a href="/references" class="anav-trigger">Références</a></li>
       <li class="anav-item" data-key="res"><a href="/ressources" class="anav-trigger">Ressources</a></li>
       <li class="anav-item" data-key="apropos"><a href="/a-propos" class="anav-trigger">À propos</a></li>
     </ul>
@@ -289,7 +282,7 @@
       <article class="rf-ref">
         <span class="rf-tag">Chiffrer</span>
         <strong>Équipement de santé, marché public</strong>
-        <p>8 lots de second œuvre : CCTP, DPGF et estimatif, puis analyse des offres de cinq candidats.</p>
+        <p>8 lots de second œuvre : CCTP, DPGF et estimatif, puis analyse des neuf offres reçues et rapport d'analyse.</p>
         <span class="rf-badge">Accord client à obtenir</span>
       </article>
       <article class="rf-ref">
@@ -301,10 +294,11 @@
       <article class="rf-ref">
         <span class="rf-tag">Contre-chiffrer</span>
         <strong>Litige avec un promoteur (VEFA)</strong>
-        <p>Revue critique et contre-chiffrage indépendant, note versée au dossier avant l'audience.</p>
+        <p>Revue critique de deux estimations, chiffrage indépendant et note signée, remise avant la date fixée par l'avocat.</p>
         <span class="rf-badge">Accord client à obtenir</span>
       </article>
     </div>
+    <p style="margin-top:28px"><a class="rf-more" href="/references" data-ev="home_refs">Toutes les références, en détail →</a></p>
   </div>
 </section>
 
@@ -321,7 +315,7 @@
         <p class="rf-eyebrow">Avocats</p>
         <h2>Un chiffrage contesté pèse dans le dossier.</h2>
         <p>Sur pièces et dans les délais de la mise en état, je produis une note signée qui explique chaque poste et cite ses sources de prix.</p>
-        <a class="rf-btn rf-btn-line" href="/contre-chiffrage-travaux-litige#avocats" data-ev="home_band_avocats">Le contre-chiffrage en pratique</a>
+        <a class="rf-btn rf-btn-line" href="/avocats-contentieux-construction" data-ev="home_band_avocats">Ce que je fournis aux avocats</a>
       </div>
     </div>
   </div>
@@ -337,7 +331,6 @@
       <details><summary>Travaillez-vous à distance ?</summary><p>Oui, sur pièces : plans, descriptifs, devis, rapports. Un déplacement en Normandie ou en Île-de-France reste possible, sur devis.</p></details>
       <details><summary>Quels sont les délais ?</summary><p>Le devis arrive sous 2 jours ouvrés après réception des pièces. Le délai de remise est fixé au devis, avec une option délai court.</p></details>
       <details><summary>Mes pièces restent-elles confidentielles ?</summary><p>Oui. Elles servent uniquement à la mission et ne sont transmises à personne.</p></details>
-      <details><summary>Êtes-vous assuré ?</summary><p>[À COMPLÉTER : assureur et garanties RC Pro, après vérification de la couverture des avis techniques en contentieux]</p></details>
     </div>
   </div>
 </section>
@@ -376,12 +369,12 @@
     <p class="afoot-title">Vous êtes</p>
     <a href="/chiffrage-dce-economiste#architectes">Architecte ou maître d'œuvre</a>
     <a href="/chiffrage-devis-entreprise">Entreprise du bâtiment</a>
-    <a href="/contre-chiffrage-travaux-litige#avocats">Avocat</a>
-    <a href="/chiffrage-dce-economiste#confreres">Économiste ou BET</a>
+    <a href="/avocats-contentieux-construction">Avocat</a>
+    <a href="/economiste-sous-traitance">Économiste ou BET</a>
   </div>
   <div class="afoot-col">
     <p class="afoot-title">ADORA</p>
-    <a href="/#references">Références</a>
+    <a href="/references">Références</a>
     <a href="/ressources">Ressources</a>
     <a href="/a-propos">À propos</a>
     <a href="/contact">Envoyer votre dossier</a>
@@ -393,7 +386,7 @@
     <a href="https://cal.com/aymeric-adora/decouverte" target="_blank" rel="noopener">Réserver 15 min</a>
   </div>
 </div>
-<div class="afoot-legal">© 2026 ADORA · EI Aymeric Dussauze · SIRET 532 886 918 00020 · TVA non applicable, art. 293 B du CGI<br><a href="/mentions-legales">Mentions légales</a> · <a href="/politique-confidentialite">Confidentialité</a> · <a href="/cgv">CGV</a> · <button type="button" class="adora-cmp-footer-link" onclick="if(window.adoraConsent)window.adoraConsent.show()">Gérer mes cookies</button> · <a href="/estimateur">Vous êtes particulier ?</a></div>
+<div class="afoot-legal">© 2026 ADORA · EI Aymeric Dussauze · SIRET 532 886 918 00020 · TVA non applicable, art. 293 B du CGI<br><a href="/mentions-legales">Mentions légales</a> · <a href="/politique-confidentialite">Confidentialité</a> · <a href="/cgv">CGV</a> · <button type="button" class="adora-cmp-footer-link" onclick="if(window.adoraConsent)window.adoraConsent.show()">Gérer mes cookies</button> · <a href="/particuliers">Vous êtes particulier ?</a></div>
 </footer>
 <!-- /ADORA FOOTER -->
 <script>

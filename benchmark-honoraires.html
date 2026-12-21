@@ -11,12 +11,12 @@
 <link rel="stylesheet" href="assets/fonts/adora-fonts.css">
 
 <title>Benchmark des honoraires en marché public 2026 | IDF &amp; Normandie | ADORA</title>
-<meta name="description" content="4 472 marchés publics de maîtrise d'œuvre et d'ingénierie analysés en Île-de-France et en Normandie. Fourchettes d'honoraires p10 à p90 par typologie. Rapport PDF et classeur Excel livrés immédiatement, 79 € au lancement.">
+<meta name="description" content="4 472 marchés publics de maîtrise d'œuvre et d'ingénierie analysés en Île-de-France et en Normandie. Fourchettes d'honoraires p10 à p90 par typologie. Rapport PDF et classeur Excel gratuits pour les professionnels.">
 <link rel="canonical" href="https://adora-economie.fr/benchmark-honoraires">
 <meta property="og:type" content="product">
 <meta property="og:url" content="https://adora-economie.fr/benchmark-honoraires">
 <meta property="og:title" content="Le juste prix de vos honoraires en marché public | ADORA">
-<meta property="og:description" content="4 472 marchés de maîtrise d'œuvre et d'ingénierie analysés, fourchettes p10 à p90 par typologie et par département. Rapport PDF et classeur Excel livrés immédiatement.">
+<meta property="og:description" content="4 472 marchés de maîtrise d'œuvre et d'ingénierie analysés, fourchettes p10 à p90 par typologie et par département. Rapport PDF et classeur Excel gratuits pour les professionnels.">
 <meta property="og:image" content="https://adora-economie.fr/img/articles/benchmark-honoraires.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -25,7 +25,7 @@
 <meta property="og:site_name" content="ADORA">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Le juste prix de vos honoraires en marché public | ADORA">
-<meta name="twitter:description" content="4 472 marchés publics analysés, fourchettes d'honoraires p10 à p90 par typologie. Livraison immédiate, 79 € au lancement.">
+<meta name="twitter:description" content="4 472 marchés publics analysés, fourchettes d'honoraires p10 à p90 par typologie. Gratuit, envoyé par e-mail aux professionnels.">
 <meta name="twitter:image" content="https://adora-economie.fr/img/articles/benchmark-honoraires.jpg">
 <meta name="geo.region" content="FR-NOR">
 <meta name="geo.placename" content="Louviers">
@@ -451,9 +451,9 @@ img{max-width:100%;height:auto}
       "offers": {
         "@type": "Offer",
         "url": "https://adora-economie.fr/benchmark-honoraires",
-        "price": "79.00",
+        "price": "0",
         "priceCurrency": "EUR",
-        "availability": "https://schema.org/PreOrder",
+        "availability": "https://schema.org/InStock",
         "seller": { "@id": "https://adora-economie.fr/#business" }
       }
     },
@@ -464,8 +464,8 @@ img{max-width:100%;height:auto}
         { "@type": "Question", "name": "Quelle période est couverte ?", "acceptedAnswer": { "@type": "Answer", "text": "Les deux dernières années glissantes à la date d'édition du rapport, pour les marchés de plus de 40 000 € HT. Les marchés plus petits ne sont pas soumis à publication et n'y figurent donc pas." } },
         { "@type": "Question", "name": "Pourquoi pas de ratio au m² ?", "acceptedAnswer": { "@type": "Answer", "text": "Parce que les acheteurs publics décrivent leurs marchés en mots, presque jamais en surfaces. Un ratio au m² serait statistiquement fragile : le rapport s'appuie sur les montants d'honoraires et les durées de mission, bien plus fiables." } },
         { "@type": "Question", "name": "Puis-je m'appuyer sur ces chiffres pour mes offres ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui. Ce sont des repères de marché issus de données publiques : ils vous aident à fixer votre prix et à argumenter en négociation. Ils ne remplacent pas l'analyse propre à chaque consultation." } },
-        { "@type": "Question", "name": "Quand vais-je recevoir le benchmark ?", "acceptedAnswer": { "@type": "Answer", "text": "Tout de suite. Dès le paiement validé, vous recevez par e-mail le lien de téléchargement du rapport PDF et du classeur Excel, avec votre facture." } },
-        { "@type": "Question", "name": "Et en dehors de l'Île-de-France et de la Normandie ?", "acceptedAnswer": { "@type": "Answer", "text": "Une édition nationale est en préparation. Les acheteurs de cette édition seront prévenus en priorité." } }
+        { "@type": "Question", "name": "Quand vais-je recevoir le benchmark ?", "acceptedAnswer": { "@type": "Answer", "text": "Sous 24 heures ouvrées : je vous envoie par e-mail le lien de téléchargement du rapport PDF et du classeur Excel." } },
+        { "@type": "Question", "name": "Et en dehors de l'Île-de-France et de la Normandie ?", "acceptedAnswer": { "@type": "Answer", "text": "Une édition nationale est en préparation. Les destinataires de cette édition seront prévenus en priorité." } }
       ]
     }
   ]
@@ -507,6 +507,19 @@ img{max-width:100%;height:auto}
   <link rel="stylesheet" href="assets/css/adora-cmp.css">
   <script src="assets/js/adora-cmp.js"></script>
   <!-- /ADORA CMP -->
+<script src="/assets/js/adora-forms.js" defer></script>
+<style>
+.bm-form{display:flex;flex-direction:column;gap:14px;margin:8px 0 0}
+.bm-form .rf-field{display:flex;flex-direction:column;gap:6px;text-align:left}
+.bm-form label{font-weight:700;font-size:14.5px;color:#0D1025}
+.bm-form .rf-input{font:inherit;font-size:16px;color:#1E1B4B;background:#fff;border:1px solid #CBD5E1;border-radius:10px;padding:12px 14px;min-height:48px;width:100%;box-sizing:border-box}
+.bm-form .rf-input:focus{outline:3px solid rgba(34,211,238,.45);border-color:#0E7490}
+.bm-form .rf-check{display:flex;gap:10px;align-items:flex-start;font-size:14px;font-weight:400;color:#475569;text-align:left}
+.bm-form .rf-check input{margin-top:4px;width:18px;height:18px;flex:none;accent-color:#0E7490}
+.bm-form .rf-form-msg{margin:0;font-size:15px}
+.bm-form .rf-form-msg.is-ok{color:#065F46;font-weight:700}
+.bm-form .rf-form-msg.is-err{color:#B91C1C}
+</style>
 </head>
 <body>
 
@@ -520,7 +533,7 @@ img{max-width:100%;height:auto}
       <li class="anav-item" data-key="chiffrer"><a href="/chiffrage-dce-economiste" class="anav-trigger">Chiffrer</a></li>
       <li class="anav-item" data-key="verifier"><a href="/relecture-dpgf-estimation" class="anav-trigger">Vérifier</a></li>
       <li class="anav-item" data-key="contre"><a href="/contre-chiffrage-travaux-litige" class="anav-trigger">Contre-chiffrer</a></li>
-      <li class="anav-item" data-key="refs"><a href="/#references" class="anav-trigger">Références</a></li>
+      <li class="anav-item" data-key="refs"><a href="/references" class="anav-trigger">Références</a></li>
       <li class="anav-item" data-key="res"><a href="/ressources" class="anav-trigger">Ressources</a></li>
       <li class="anav-item" data-key="apropos"><a href="/a-propos" class="anav-trigger">À propos</a></li>
     </ul>
@@ -537,7 +550,7 @@ img{max-width:100%;height:auto}
   <div class="container bm-hero-grid">
     <div>
 <!-- ADORA BREADCRUMB -->
-<nav class="abc" aria-label="Fil d'Ariane"><ol><li><a href="/">Accueil</a></li><li><a href="/chiffrage-dce-economiste">Professionnels</a></li><li><span aria-current="page">Benchmark des honoraires</span></li></ol></nav>
+<nav class="abc" aria-label="Fil d'Ariane"><ol><li><a href="/">Accueil</a></li><li><a href="/ressources">Ressources</a></li><li><span aria-current="page">Benchmark des honoraires</span></li></ol></nav>
 <!-- /ADORA BREADCRUMB -->
       <div class="hero-badges">
         <span class="hero-badge">Commande publique</span>
@@ -547,10 +560,10 @@ img{max-width:100%;height:auto}
       <h1>Le juste prix de vos <em>honoraires</em> en marché public.</h1>
       <p class="lead">4 472 marchés de prestations d'architecture, d'ingénierie et d'assistance, classés par typologie d'opération et par département. Les fourchettes réellement retenues par les acheteurs publics, réunies dans un seul rapport.</p>
       <div class="bm-hero-ctas">
-        <a href="#offre" class="btn btn-accent">Commander à 79 €</a>
+        <a href="#offre" class="btn btn-accent">Recevoir le benchmark</a>
         <a href="#contenu" class="btn btn-outline">Voir le contenu</a>
       </div>
-      <p class="bm-hero-note">Prix de lancement réservé aux 20 premiers exemplaires, puis 129 €. Rapport PDF et classeur Excel livrés par e-mail dès le paiement.</p>
+      <p class="bm-hero-note">Gratuit pour les architectes, maîtres d'œuvre, BET et AMO. Rapport PDF et classeur Excel envoyés par e-mail sous 24 heures ouvrées.</p>
     </div>
     <div class="bm-stats">
       <div class="bm-stats-grid">
@@ -766,28 +779,35 @@ img{max-width:100%;height:auto}
 <section class="section" id="offre">
   <div class="container">
     <div class="bm-head center">
-      <span class="bm-eyebrow">Commande</span>
-      <h2 class="bm-h2">Recevez le benchmark aujourd'hui</h2>
+      <span class="bm-eyebrow">Gratuit</span>
+      <h2 class="bm-h2">Recevez le benchmark par e-mail</h2>
     </div>
     <div class="bm-offer">
       <div class="bm-price-card">
-        <span class="bm-ribbon">Prix de lancement</span>
+        <span class="bm-ribbon">Gratuit</span>
         <div class="bm-price-head">
           <h3>Benchmark des honoraires en marché public</h3>
           <p class="ed">Édition 2026 · Île-de-France et Normandie</p>
-          <span class="bm-price">79 €</span>
-          <p class="bm-price-then">Pour les 20 premiers exemplaires, puis 129 €</p>
-          <p class="bm-vat">TVA non applicable, art. 293 B du CGI</p>
+          <span class="bm-price">Gratuit</span>
+          <p class="bm-price-then">Pour les architectes, maîtres d'œuvre, BET et AMO</p>
         </div>
         <ul class="bm-incl">
           <li><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6D4FD1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Rapport PDF de synthèse</span></li>
           <li><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6D4FD1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Classeur Excel : fourchettes par typologie, par département, acheteurs et titulaires</span></li>
-          <li><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6D4FD1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Facture au nom de votre structure, envoyée automatiquement</span></li>
-          <li><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6D4FD1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Livraison immédiate par e-mail, lien de téléchargement</span></li>
+          <li><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6D4FD1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Fourchettes p10, p25, médiane, p75, p90 par typologie d'opération</span></li>
+          <li><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6D4FD1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Envoi par e-mail sous 24 heures ouvrées, lien de téléchargement</span></li>
         </ul>
-        <a href="#offre" class="btn btn-accent bm-buy" data-checkout data-note="bm-note-offre">Commander à 79 €</a>
-        <p class="bm-note" id="bm-note-offre" role="status" aria-live="polite"></p>
-        <p class="bm-reassure">Paiement sécurisé par Stripe. Contenu numérique fourni dès le paiement : en commandant, vous demandez la livraison immédiate. <a href="/cgv">Conditions générales de vente</a></p>
+<form class="rf-form bm-form" data-formspree="https://formspree.io/f/maqaewbn" data-ev="benchmark" data-ok="Demande reçue. Le benchmark vous arrive par e-mail sous 24 heures ouvrées." novalidate>
+          <input type="hidden" name="_subject" value="[Benchmark ADORA] Demande du benchmark des honoraires">
+          <input type="hidden" name="_formType" value="benchmark_gratuit">
+          <div class="rf-field"><label for="bm-email">Email professionnel</label><input class="rf-input" type="email" id="bm-email" name="email" required autocomplete="email" placeholder="prenom@agence.fr"></div>
+          <div class="rf-field"><label for="bm-structure">Structure</label><input class="rf-input" type="text" id="bm-structure" name="structure" required autocomplete="organization" placeholder="Nom de l'agence, du BET ou du cabinet"></div>
+          <div class="rf-field"><label for="bm-metier">Vous êtes</label><select class="rf-input" id="bm-metier" name="metier" required><option value="">Choisir</option><option>Architecte ou maître d'œuvre</option><option>Bureau d'études ou économiste</option><option>AMO</option><option>Acheteur public</option><option>Autre</option></select></div>
+          <label class="rf-check"><input type="checkbox" name="lettre" value="oui"><span>Recevoir aussi les prochains guides par e-mail (facultatif)</span></label>
+          <button type="submit" class="btn btn-accent">Recevoir le benchmark</button>
+          <p class="rf-form-msg" role="status" aria-live="polite"></p>
+        </form>
+        <p class="bm-reassure">Votre adresse sert à l'envoi du benchmark et, si vous le cochez, des prochains guides. <a href="/politique-confidentialite">Confidentialité</a></p>
       </div>
     </div>
   </div>
@@ -805,8 +825,8 @@ img{max-width:100%;height:auto}
       <details><summary>Quelle période est couverte ?</summary><p>Les deux dernières années glissantes à la date d'édition du rapport, pour les marchés de plus de 40 000 € HT. Les marchés plus petits ne sont pas soumis à publication et n'y figurent donc pas.</p></details>
       <details><summary>Pourquoi pas de ratio au m² ?</summary><p>Parce que les acheteurs publics décrivent leurs marchés en mots, presque jamais en surfaces. Un ratio au m² serait statistiquement fragile : le rapport s'appuie sur les montants d'honoraires et les durées de mission, bien plus fiables.</p></details>
       <details><summary>Puis-je m'appuyer sur ces chiffres pour mes offres ?</summary><p>Oui. Ce sont des repères de marché issus de données publiques : ils vous aident à fixer votre prix et à argumenter en négociation. Ils ne remplacent pas l'analyse propre à chaque consultation.</p></details>
-      <details><summary>Quand vais-je recevoir le benchmark ?</summary><p>Tout de suite. Dès le paiement validé, vous recevez par e-mail le lien de téléchargement du rapport PDF et du classeur Excel, avec votre facture.</p></details>
-      <details><summary>Et en dehors de l'Île-de-France et de la Normandie ?</summary><p>Une édition nationale est en préparation. Les acheteurs de cette édition seront prévenus en priorité.</p></details>
+      <details><summary>Quand vais-je recevoir le benchmark ?</summary><p>Sous 24 heures ouvrées : je vous envoie par e-mail le lien de téléchargement du rapport PDF et du classeur Excel.</p></details>
+      <details><summary>Et en dehors de l'Île-de-France et de la Normandie ?</summary><p>Une édition nationale est en préparation. Les destinataires de cette édition seront prévenus en priorité.</p></details>
     </div>
   </div>
 </section>
@@ -815,8 +835,8 @@ img{max-width:100%;height:auto}
 <section class="cta-band bm-final">
   <div class="container">
     <h2>Votre prochain MAPA mérite un prix argumenté.</h2>
-    <p class="cta-sub">79 € pour les 20 premiers exemplaires, livraison immédiate par e-mail.</p>
-    <div class="cta-btns"><a href="#offre" class="btn btn-accent">Commander à 79 €</a></div>
+    <p class="cta-sub">Gratuit, envoyé par e-mail sous 24 heures ouvrées.</p>
+    <div class="cta-btns"><a href="#offre" class="btn btn-accent">Recevoir le benchmark</a></div>
   </div>
 </section>
 
@@ -840,12 +860,12 @@ img{max-width:100%;height:auto}
     <p class="afoot-title">Vous êtes</p>
     <a href="/chiffrage-dce-economiste#architectes">Architecte ou maître d'œuvre</a>
     <a href="/chiffrage-devis-entreprise">Entreprise du bâtiment</a>
-    <a href="/contre-chiffrage-travaux-litige#avocats">Avocat</a>
-    <a href="/chiffrage-dce-economiste#confreres">Économiste ou BET</a>
+    <a href="/avocats-contentieux-construction">Avocat</a>
+    <a href="/economiste-sous-traitance">Économiste ou BET</a>
   </div>
   <div class="afoot-col">
     <p class="afoot-title">ADORA</p>
-    <a href="/#references">Références</a>
+    <a href="/references">Références</a>
     <a href="/ressources">Ressources</a>
     <a href="/a-propos">À propos</a>
     <a href="/contact">Envoyer votre dossier</a>
@@ -857,35 +877,32 @@ img{max-width:100%;height:auto}
     <a href="https://cal.com/aymeric-adora/decouverte" target="_blank" rel="noopener">Réserver 15 min</a>
   </div>
 </div>
-<div class="afoot-legal">© 2026 ADORA · EI Aymeric Dussauze · SIRET 532 886 918 00020 · TVA non applicable, art. 293 B du CGI<br><a href="/mentions-legales">Mentions légales</a> · <a href="/politique-confidentialite">Confidentialité</a> · <a href="/cgv">CGV</a> · <button type="button" class="adora-cmp-footer-link" onclick="if(window.adoraConsent)window.adoraConsent.show()">Gérer mes cookies</button> · <a href="/estimateur">Vous êtes particulier ?</a></div>
+<div class="afoot-legal">© 2026 ADORA · EI Aymeric Dussauze · SIRET 532 886 918 00020 · TVA non applicable, art. 293 B du CGI<br><a href="/mentions-legales">Mentions légales</a> · <a href="/politique-confidentialite">Confidentialité</a> · <a href="/cgv">CGV</a> · <button type="button" class="adora-cmp-footer-link" onclick="if(window.adoraConsent)window.adoraConsent.show()">Gérer mes cookies</button> · <a href="/particuliers">Vous êtes particulier ?</a></div>
 </footer>
 <!-- /ADORA FOOTER -->
 
 <!-- Bouton flottant de commande -->
 <div class="bm-float" id="bm-float">
   <button type="button" class="bm-pill" id="bm-pill" aria-expanded="false" aria-controls="bm-panel">
-    <span>Commander</span>
-    <span class="bm-pill-price">79 €<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#22D3EE" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg></span>
+    <span>Recevoir</span>
+    <span class="bm-pill-price">Gratuit<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#22D3EE" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg></span>
   </button>
   <div class="bm-panel" id="bm-panel" role="dialog" aria-modal="false" aria-labelledby="bm-panel-title" hidden>
     <div class="bm-panel-top">
-      <span class="bm-ribbon">Prix de lancement</span>
+      <span class="bm-ribbon">Gratuit</span>
       <button type="button" class="bm-close" id="bm-panel-close" aria-label="Fermer l'offre"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0D1025" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12"/><path d="M18 6L6 18"/></svg></button>
     </div>
     <div>
       <h3 id="bm-panel-title">Benchmark des honoraires en marché public</h3>
       <p class="ed">Édition 2026 · Île-de-France et Normandie</p>
     </div>
-    <div class="bm-panel-price"><b>79 €</b><span>pour les 20 premiers exemplaires, puis 129 €</span></div>
-    <p class="bm-vat">TVA non applicable, art. 293 B du CGI</p>
+    <div class="bm-panel-price"><b>Gratuit</b><span>pour les architectes, maîtres d'œuvre, BET et AMO</span></div>
     <ul class="bm-incl">
       <li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6D4FD1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Rapport PDF et classeur Excel détaillé</span></li>
-      <li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6D4FD1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Facture au nom de votre structure</span></li>
-      <li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6D4FD1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Livraison immédiate par e-mail</span></li>
+      <li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6D4FD1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Fourchettes p10 à p90 par typologie</span></li>
+      <li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6D4FD1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Envoi par e-mail sous 24 heures ouvrées</span></li>
     </ul>
-    <a href="#offre" class="btn btn-accent bm-buy" data-checkout data-note="bm-note-panel">Commander à 79 €</a>
-    <p class="bm-note" id="bm-note-panel" role="status" aria-live="polite"></p>
-    <a href="#offre" class="bm-panel-more" id="bm-panel-more">Voir le détail de l'offre</a>
+    <a href="#offre" class="btn btn-accent bm-buy" id="bm-panel-go">Recevoir le benchmark</a>
   </div>
 </div>
 
@@ -893,49 +910,12 @@ img{max-width:100%;height:auto}
 (function () {
   'use strict';
 
-  /* ── Configuration de la vente ───────────────────────────────────
-     stripeLink : Payment Link Stripe à 79 € (plink_1UV4Z6QfpdvmUTEZWsc8yR5W,
-     créé le 27/10/2026, limité à 21 paiements). Redirection après paiement :
-     https://adora-economie.fr/paiement-reussi-benchmark.html?prix=79&session_id={CHECKOUT_SESSION_ID}
-     Passage à 129 € : build/benchmark/bascule_129.py (second lien Stripe).
-     Vider la valeur pour revenir au message de repli (commande par email). */
-  var CONFIG = {
-    stripeLink: 'https://buy.stripe.com/28E5kF917gAe2H0dmZ4Rq03?locale=fr',
-    price: 79,
-    itemId: 'benchmark-honoraires-2026',
-    itemName: 'Benchmark des honoraires en marché public 2026'
-  };
-
-  var NOTE_HTML = 'Le paiement en ligne est momentanément indisponible. Pour commander le benchmark, écrivez-moi à <a href="mailto:contact@adora-economie.fr?subject=Commande%20benchmark%20honoraires">contact@adora-economie.fr</a>.';
-
-  function track(name, params) {
-    try { if (typeof window.gtag === 'function') { window.gtag('event', name, params); } } catch (e) {}
-  }
-
-  var buttons = document.querySelectorAll('[data-checkout]');
-  Array.prototype.forEach.call(buttons, function (btn) {
-    if (CONFIG.stripeLink) { btn.setAttribute('href', CONFIG.stripeLink); }
-    btn.addEventListener('click', function (ev) {
-      if (!CONFIG.stripeLink) {
-        ev.preventDefault();
-        var note = document.getElementById(btn.getAttribute('data-note'));
-        if (note) { note.innerHTML = NOTE_HTML; }
-        return;
-      }
-      track('begin_checkout', {
-        currency: 'EUR',
-        value: CONFIG.price,
-        items: [{ item_id: CONFIG.itemId, item_name: CONFIG.itemName, price: CONFIG.price, quantity: 1 }]
-      });
-    });
-  });
-
   /* ── Bouton flottant : pilule → panneau d'offre ───────────────── */
   var wrap = document.getElementById('bm-float');
   var pill = document.getElementById('bm-pill');
   var panel = document.getElementById('bm-panel');
   var closeBtn = document.getElementById('bm-panel-close');
-  var more = document.getElementById('bm-panel-more');
+  var more = document.getElementById('bm-panel-go');
   var offer = document.getElementById('offre');
   if (!wrap || !pill || !panel) { return; }
 

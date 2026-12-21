@@ -192,3 +192,65 @@ p{margin:0}
 @media (prefers-reduced-motion:reduce){.rf *{transition:none!important}html{scroll-behavior:auto}}
 .rf-card.rf-kv li,.rf-card .rf-kv li{color:var(--text)}
 .rf-card.rf-kv b,.rf-card .rf-kv b{color:var(--teal);font-size:13px}
+
+/* ── Lot 2 (bascule complète) ─────────────────────────────────────────── */
+/* Portrait */
+.rf-portrait{margin:0;justify-self:center;text-align:center}
+.rf-portrait img{display:block;width:240px;height:240px;border-radius:50%;object-fit:cover;border:3px solid rgba(34,211,238,.55)}
+.rf-portrait figcaption{margin-top:16px;font-weight:700;color:#fff;line-height:1.4}
+.rf-portrait figcaption span{font-weight:400;font-size:14px;color:#CBD5E1}
+.rf-card .rf-tag{display:block}
+
+/* Carte mise en avant (ressources) */
+.rf-feature{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:32px;align-items:center;margin:0 0 32px;padding:36px;border-radius:16px;background:var(--ink);color:#fff;text-decoration:none;border:1px solid var(--ink);transition:transform .2s}
+.rf-feature:hover{transform:translateY(-2px)}
+.rf-feature .rf-tag{color:var(--cyan)}
+.rf-feature h3{color:#fff;font-weight:800;font-size:26px;margin:10px 0 12px}
+.rf-feature p{color:#CBD5E1;font-size:16px;margin-bottom:16px}
+.rf-feature .rf-more{color:var(--cyan)}
+.rf-feature-stats{margin:0;padding:0;list-style:none;display:grid;gap:14px}
+.rf-feature-stats li{border-left:2px solid var(--cyan);padding-left:14px;font-size:14px;color:#CBD5E1}
+.rf-feature-stats strong{display:block;font-family:'Montserrat',sans-serif;font-size:26px;color:#fff}
+
+/* Articles */
+.rf-arts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.rf-art{display:flex;flex-direction:column;gap:10px;background:#fff;border:1px solid var(--rule);border-radius:14px;padding:26px;text-decoration:none;color:var(--text);transition:border-color .2s,transform .2s}
+.rf-art:hover{border-color:var(--cyan);transform:translateY(-2px)}
+.rf-art h3{font-weight:800;font-size:19px;line-height:1.3}
+.rf-art p{font-size:15px;color:var(--mut)}
+.rf-art-meta{margin-top:auto;padding-top:8px;font-family:var(--mono);font-size:12.5px;color:var(--mut2)}
+
+/* Formulaires */
+.rf-form{display:flex;flex-direction:column;gap:16px;background:#fff;border:1px solid var(--rule);border-radius:16px;padding:28px}
+.rf-field{display:flex;flex-direction:column;gap:6px}
+.rf-field label{font-weight:700;font-size:14.5px;color:var(--ink)}
+.rf-input{font:inherit;font-size:16px;color:var(--text);background:#fff;border:1px solid #CBD5E1;border-radius:10px;padding:12px 14px;min-height:48px;width:100%}
+.rf-input:focus{outline:3px solid rgba(34,211,238,.45);border-color:var(--teal)}
+.rf-check{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;color:var(--mut)}
+.rf-check input{margin-top:5px;width:18px;height:18px;flex:none;accent-color:var(--teal)}
+.rf-form .rf-btn{align-self:flex-start}
+.rf-form-msg{font-size:15px;min-height:0}
+.rf-form-msg.is-ok{color:#065F46;font-weight:700}
+.rf-form-msg.is-err{color:#B91C1C}
+.rf-form-legal{font-size:13px;color:var(--mut2)}
+
+/* Pages légales */
+.rf-legal{max-width:780px}
+.rf-legal h2{font-weight:800;font-size:22px;margin:40px 0 12px}
+.rf-legal h2:first-child{margin-top:0}
+.rf-legal h3{font-weight:700;font-size:17px;margin:20px 0 6px}
+.rf-legal p{margin:0 0 14px;font-size:16px}
+.rf-legal ul{margin:0 0 14px;padding-left:22px}
+.rf-legal li{margin:0 0 6px}
+.rf-legal-box{background:var(--paper);border:1px solid var(--rule);border-radius:12px;padding:18px 22px;font-size:15px}
+.rf-legal-date{margin-top:36px!important;font-size:14px!important;color:var(--mut2)}
+
+@media (max-width:960px){
+ .rf-feature{grid-template-columns:1fr}
+ .rf-portrait{justify-self:start}
+ .rf-portrait img{width:180px;height:180px}
+}
+@media (max-width:600px){
+ .rf-feature,.rf-form{padding:24px}
+}
+.rf-arts.is-2{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
