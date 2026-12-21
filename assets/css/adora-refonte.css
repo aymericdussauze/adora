@@ -347,3 +347,28 @@ p{margin:0}
 @media (max-width:960px){.rf-portrait::before{width:180px}}
 .rf-ref p.rf-fig{font-family:'Montserrat',sans-serif;font-weight:800;font-size:34px;line-height:1;margin:8px 0 12px;color:var(--ink)}
 .rf-ref p.rf-fig span{font-family:'Plus Jakarta Sans',sans-serif;font-weight:500;font-size:14px;line-height:1.4;color:var(--mut)}
+
+/* Accueil, premier écran (21/12/2026) */
+/* « Vous êtes » : un accès direct à la page de chaque public */
+.rf-who{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:56px;padding-top:28px;border-top:1px solid rgba(255,255,255,.12)}
+.rf-who-t{margin:0;font-size:15px;font-weight:700;color:var(--cyan)}
+.rf-who ul{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+.rf-who a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border:1px solid rgba(255,255,255,.22);border-radius:100px;color:#fff;font-size:15px;font-weight:600;line-height:1.3;text-decoration:none;transition:border-color .2s,background .2s}
+.rf-who a::after{content:'→';color:var(--cyan)}
+.rf-who a:hover{border-color:var(--cyan);background:rgba(34,211,238,.08)}
+/* Mobile : moins d'espace, pour que le plan coté dépasse en bas du premier écran */
+@media (max-width:600px){
+ .rf-hero.is-home{padding:36px 0 48px}
+ .rf-hero.is-home .rf-hero-grid{gap:20px}
+ .rf-hero.is-home .rf-eyebrow{font-size:14px;margin-bottom:16px}
+ .rf-hero.is-home h1{margin-bottom:18px}
+ .rf-hero.is-home .rf-lead{margin-bottom:24px}
+ .rf-hero.is-home .rf-ctas{margin-bottom:22px}
+ .rf-who{margin-top:36px;padding-top:22px}
+ .rf-who a{font-size:14.5px;padding:8px 14px}
+}
+/* Prix détaillés d'une carte d'offre : libellé à gauche, montant à droite, jamais coupé */
+.rf-prices{margin:auto 0 0;padding:16px 0 0;border-top:1px solid var(--rule);list-style:none;display:grid;gap:8px;font-size:14px;line-height:1.45}
+.rf-prices li{display:flex;justify-content:space-between;align-items:baseline;gap:14px}
+.rf-prices b{flex:none;font-family:var(--mono);font-size:13.5px;font-weight:600;color:var(--ink);white-space:nowrap}
+.rf-chips li strong{white-space:nowrap}
