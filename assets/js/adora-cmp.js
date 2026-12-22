@@ -4,15 +4,15 @@
  * Date : 28/04/2026
  *
  * Architecture :
- *   - Bloque GA4 + Sentry par défaut (CNIL 2024)
+ *   - Bloque GA4 par défaut (CNIL 2024) ; Sentry retiré du site le 21/12/2026
  *   - Charge uniquement après opt-in explicite
  *   - Cloudflare Web Analytics : cookieless, exempté
  *   - Consent Mode v2 Google activé (modélisation conversions)
  *   - localStorage clé : adora_consent_v1
  *
  * Usage :
- *   1. Charger ce fichier en <head> AVANT les scripts GA4 et Sentry
- *   2. Les scripts GA4 / Sentry doivent avoir l'attribut type="text/plain"
+ *   1. Charger ce fichier en <head> AVANT le script GA4
+ *   2. Le script GA4 doit avoir l'attribut type="text/plain"
  *      data-adora-consent="analytics" pour être différés.
  *   3. Le CMP les active dynamiquement après consentement.
  *
@@ -188,7 +188,8 @@
                   <span class="adora-cmp-badge">Toujours actif</span>
                 </div>
                 <p class="adora-cmp-cat-desc">
-                  Sécurité du site (Cloudflare), protection des formulaires (Formspree).
+                  Mémorisation de votre choix sur les cookies, dans votre navigateur.
+                  La mesure de fréquentation de Cloudflare fonctionne sans cookie.
                   Aucun cookie publicitaire ni de profilage.
                 </p>
               </div>
@@ -210,7 +211,7 @@
                   </label>
                 </div>
                 <p class="adora-cmp-cat-desc">
-                  Google Analytics 4 et Sentry pour comprendre l'usage du site et corriger les bugs.
+                  Google Analytics 4, pour comprendre comment le site est utilisé.
                   Conservation : 14 mois maximum. Aucune donnée publicitaire.
                 </p>
               </div>
