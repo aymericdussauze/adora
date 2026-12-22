@@ -108,7 +108,7 @@
   });
 })();
 
-// ADORA BARRE MOBILE (21/12/2026) : « Appeler » et « Réserver 15 min » toujours à portée de pouce.
+// ADORA BARRE MOBILE (21/12/2026) : « Appeler » et « Réserver un appel » (de 15 min) toujours à portée de pouce.
 // Visible sur téléphone seulement (adora-layout.css, max-width 760px). Clics comptés via data-ev.
 (function () {
   'use strict';
@@ -125,7 +125,7 @@
     bar.setAttribute('aria-label', 'Contact rapide');
     bar.innerHTML =
       '<a class="amob-btn is-call" href="tel:' + TEL + '" data-ev="mobile_barre_appel">' + ICON_TEL + 'Appeler</a>' +
-      '<a class="amob-btn is-cal" href="' + CAL + '" target="_blank" rel="noopener" data-ev="mobile_barre_rdv">' + ICON_CAL + 'Réserver 15 min</a>';
+      '<a class="amob-btn is-cal" href="' + CAL + '" target="_blank" rel="noopener" data-ev="mobile_barre_rdv">' + ICON_CAL + 'Réserver un appel</a>';
     document.body.appendChild(bar);
     document.body.classList.add('has-amob');
   }

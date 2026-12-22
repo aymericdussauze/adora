@@ -161,3 +161,8 @@ body .bm-reassure a{text-decoration:underline;text-underline-offset:2px}
  body.has-amob .rf-hero .rf-ctas a[href*="cal.com"]{display:none}
 }
 @media print{.amob{display:none!important}}
+/* 22/12/2026 : « Appeler » à sa taille, « Réserver un appel » prend le reste de la largeur */
+@media (max-width:760px){
+ .amob-btn.is-call{flex:0 0 auto;padding:0 18px}
+ .amob-btn.is-cal{flex:1 1 auto}
+}
